@@ -20,6 +20,7 @@ role:      Full-stack & AI Systems Engineer
 education: 3rd-year CSE undergraduate @ AUST, Dhaka
 focus:     [precision, concurrency, real-world constraints]
 building:  [routing engines, LP optimization, transactional DBs, multi-LLM evaluation]
+latest:    "RELAY — AI agent wallet @ 2026 Shenzhen International FinTechathon"
 motto:     "Most of what's here started at a hackathon and ended up deployed."
 ```
 
@@ -71,8 +72,14 @@ motto:     "Most of what's here started at a hackathon and ended up deployed."
 
 ## 🏆 Hackathons & Recognition
 
+> [!IMPORTANT]
+> 🌏 **International — 2026 Shenzhen International FinTechathon** · Topic F: *Agent Wallet*
+> Built **[RELAY (AgentWallet)](https://github.com/Turjo101365/AgentWallet)** — an AI treasury agent that plans and pays only inside owner-signed limits enforced by a smart contract on Ethereum Sepolia.
+> [Live evidence ↗](https://agentwallet-judge.vercel.app/evidence) · 26/26 public security checks · 390 tests passed
+
 | | Event | Project | Achievement |
 |:-:|---|---|---|
+| 🌏 | **2026 Shenzhen International FinTechathon** — Topic F: Agent Wallet | **RELAY (AgentWallet)** — AI Treasury Agent on Ethereum | International Entry |
 | 🥇 | BUP CSE Fest 2026 Software & AI Hackathon | **GridWise** — Campus Microgrid Optimization | Finalist |
 | 🥇 | BUP CSE Fest 2026 Software & AI Hackathon | **FuelGuard** — Fuel Supply Simulator | Finalist · Top 20 / 600 |
 | 🚀 | AUST CSE Carnival AI Build Hackathon | **AcadIQ** — Multi-LLM Jury & Local RAG Moderation | Finalist / Lead AI |
