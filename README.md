@@ -28,6 +28,60 @@ motto:     "Most of what's here started at a hackathon and ended up deployed."
 
 ---
 
+## 📊 GitHub Activity
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Turjo101365&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Turjo101365&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
+  <br/>
+  <img src="https://streak-stats.demolab.com?user=Turjo101365&theme=tokyonight&hide_border=true" height="165" alt="GitHub Streak" />
+</div>
+
+---
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+**Languages**<br/>
+<img src="https://skillicons.dev/icons?i=py,ts,js,cs,cpp,php&theme=dark" alt="Languages" />
+
+**Backend & Architecture**<br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,dotnet,fastapi,laravel&theme=dark" alt="Backend" />
+
+**Frontend & 3D**<br/>
+<img src="https://skillicons.dev/icons?i=react,vite,threejs,tailwind&theme=dark" alt="Frontend" />
+
+**Databases & Caching**<br/>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,redis,prisma&theme=dark" alt="Databases" />
+<img src="https://img.shields.io/badge/SQL_Server-CC292B?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" height="48" alt="SQL Server" />
+
+**Tools & DevOps**<br/>
+<img src="https://skillicons.dev/icons?i=docker,git,githubactions,linux,postman&theme=dark" alt="DevOps" />
+
+**AI / ML & Optimization**<br/>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+<img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
+<img src="https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=google&logoColor=white" alt="MediaPipe" />
+<img src="https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white" alt="SciPy" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
+<img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" />
+
+</div>
+
+---
+
+## 🏆 Hackathons & Recognition
+
+| | Event | Project | Achievement |
+|:-:|---|---|---|
+| 🥇 | BUP CSE Fest 2026 Software & AI Hackathon | **GridWise** — Campus Microgrid Optimization | Finalist |
+| 🥇 | BUP CSE Fest 2026 Software & AI Hackathon | **FuelGuard** — Fuel Supply Simulator | Finalist · Top 20 / 600 |
+| 🚀 | AUST CSE Carnival AI Build Hackathon | **AcadIQ** — Multi-LLM Jury & Local RAG Moderation | Finalist / Lead AI |
+
+---
+
 ## 🚀 Featured Projects
 
 <table>
@@ -191,60 +245,6 @@ Reframes surveillance from single-site accuracy to **cross-site transferability*
 </td>
 </tr>
 </table>
-
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-**Languages**<br/>
-<img src="https://skillicons.dev/icons?i=py,ts,js,cs,cpp,php&theme=dark" alt="Languages" />
-
-**Backend & Architecture**<br/>
-<img src="https://skillicons.dev/icons?i=nodejs,express,dotnet,fastapi,laravel&theme=dark" alt="Backend" />
-
-**Frontend & 3D**<br/>
-<img src="https://skillicons.dev/icons?i=react,vite,threejs,tailwind&theme=dark" alt="Frontend" />
-
-**Databases & Caching**<br/>
-<img src="https://skillicons.dev/icons?i=mysql,postgres,redis,prisma&theme=dark" alt="Databases" />
-<img src="https://img.shields.io/badge/SQL_Server-CC292B?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" height="48" alt="SQL Server" />
-
-**Tools & DevOps**<br/>
-<img src="https://skillicons.dev/icons?i=docker,git,githubactions,linux,postman&theme=dark" alt="DevOps" />
-
-**AI / ML & Optimization**<br/>
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
-<img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
-<img src="https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=google&logoColor=white" alt="MediaPipe" />
-<img src="https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white" alt="SciPy" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
-<img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" />
-
-</div>
-
----
-
-## 🏆 Hackathons & Recognition
-
-| | Event | Project | Achievement |
-|:-:|---|---|---|
-| 🥇 | BUP CSE Fest 2026 Software & AI Hackathon | **GridWise** — Campus Microgrid Optimization | Finalist |
-| 🥇 | BUP CSE Fest 2026 Software & AI Hackathon | **FuelGuard** — Fuel Supply Simulator | Finalist · Top 20 / 600 |
-| 🚀 | AUST CSE Carnival AI Build Hackathon | **AcadIQ** — Multi-LLM Jury & Local RAG Moderation | Finalist / Lead AI |
-
----
-
-## 📊 GitHub Activity
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Turjo101365&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Turjo101365&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
-  <br/>
-  <img src="https://streak-stats.demolab.com?user=Turjo101365&theme=tokyonight&hide_border=true" height="165" alt="GitHub Streak" />
-</div>
 
 ---
 
