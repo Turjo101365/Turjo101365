@@ -1,11 +1,7 @@
 <!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:7c3aed&height=200&section=header&text=Tanmoy%20Chowdhury%20Turjo&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=Full-stack%20%26%20AI%20Systems%20Engineer&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Header" />
-
-<a href="https://github.com/Turjo101365">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=7C3AED&center=true&vCenter=true&width=620&lines=Hyper-local+routing+engines+%F0%9F%9A%A6;Microgrid+LP+optimization+%E2%9A%A1;High-concurrency+transactional+databases+%F0%9F%94%92;Multi-LLM+evaluation+pipelines+%F0%9F%A4%96;Hackathon+prototypes+%E2%86%92+deployed+systems+%F0%9F%9A%80" alt="Typing SVG" />
-</a>
+<img src="./assets/header.svg" width="100%" alt="Tanmoy Chowdhury Turjo — Full-stack &amp; AI Systems Engineer" />
 
 <p>
   <a href="https://turjo-portfolio.onrender.com"><img src="https://img.shields.io/badge/Portfolio-turjo--portfolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
@@ -257,6 +253,6 @@ Reframes surveillance from single-site accuracy to **cross-site transferability*
 
 <sub>Crafted by Tanmoy Chowdhury Turjo · Powered by code and caffeine ☕</sub>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:1e3a8a,100:0f172a&height=110&section=footer" width="100%" alt="Footer" />
+<img src="./assets/footer.svg" width="100%" alt="Footer" />
 
 </div>
