@@ -167,7 +167,7 @@ Zero-cloud, browser-native biomedical simulation with touchless control.
 <td width="50%" valign="top">
 
 ### 🍳 FridgeMama (Leftover Chef)
-[![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github)](https://github.com/Turjo101365/FridgeMama)
+[![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github)](https://github.com/Turjo101365/leftover-chef)
 [![Live](https://img.shields.io/badge/Live-Demo-22c55e?style=flat-square&logo=vercel&logoColor=white)](https://fridgemama.vercel.app)
 
 *"What can I cook right now with what's in my fridge?"*
