@@ -183,12 +183,14 @@ Zero-cloud, browser-native biomedical simulation with touchless control.
 <tr>
 <td colspan="2" valign="top">
 
-### 💬 OmniChat AI
-[![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github)](https://github.com/Turjo101365/ai-chatbot-web)
+### 🛒 ElectroMart
+[![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github)](https://github.com/Turjo101365/Electromart)
+[![Live](https://img.shields.io/badge/Live-Demo-22c55e?style=flat-square&logo=render&logoColor=white)](https://electromart700.onrender.com)
+![Team](https://img.shields.io/badge/Team-Project-64748b?style=flat-square)
 
-Modular conversational AI gateway & RAG engine built to eliminate vendor lock-in — unifies **OpenRouter**, **Hugging Face Serverless** and **Botpress** behind one provider layer, with a LangChain.js pipeline (PDF parsing → recursive splitting → vector similarity search) and persistent MySQL session history.
+Bilingual (**Bangla / English**) online electronics store for Bangladesh with a real order pipeline — React storefront backed by an **Express + PostgreSQL** API: JWT + bcrypt accounts, server-side price & stock checks at checkout (stock restored on cancellation), public order tracking by code, an admin order-status flow, zone-based delivery charges, and a one-click Render blueprint for database + API + web.
 
-<sub>`Node.js` `Express` `React` `LangChain.js` `MySQL` `Docker Compose` `Tailwind`</sub>
+<sub>`React 19` `React Router 7` `Node.js` `Express` `PostgreSQL` `JWT` `bcrypt` `Render`</sub>
 
 </td>
 </tr>
