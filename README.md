@@ -1,141 +1,30 @@
-# Hi, I'm Tanmoy Chowdhury Turjo 👋
+<!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
+<div align="center">
 
-**Full-stack & AI systems engineer · 3rd-year CSE undergraduate at AUST, Dhaka**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:7c3aed&height=200&section=header&text=Tanmoy%20Chowdhury%20Turjo&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=Full-stack%20%26%20AI%20Systems%20Engineer&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Header" />
 
-I build systems where precision, concurrency, and real-world constraints matter — hyper-local routing engines, microgrid LP optimization, high-throughput transactional databases, and verifiable multi-LLM evaluation pipelines. Most of what's here started at a hackathon and ended up deployed.
+<a href="https://github.com/Turjo101365">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=7C3AED&center=true&vCenter=true&width=620&lines=Hyper-local+routing+engines+%F0%9F%9A%A6;Microgrid+LP+optimization+%E2%9A%A1;High-concurrency+transactional+databases+%F0%9F%94%92;Multi-LLM+evaluation+pipelines+%F0%9F%A4%96;Hackathon+prototypes+%E2%86%92+deployed+systems+%F0%9F%9A%80" alt="Typing SVG" />
+</a>
 
-🌐 [**turjo-portfolio.onrender.com**](https://turjo-portfolio.onrender.com) &nbsp;·&nbsp;✉️ [turjo5892@gmail.com](mailto:turjo5892@gmail.com)
+<p>
+  <a href="https://turjo-portfolio.onrender.com"><img src="https://img.shields.io/badge/Portfolio-turjo--portfolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="mailto:turjo5892@gmail.com"><img src="https://img.shields.io/badge/Email-turjo5892@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=Turjo101365&style=for-the-badge&color=1e3a8a&label=Profile+Views" alt="Profile views" />
+</p>
 
----
+</div>
 
-## 🚀 Featured Projects
+## 👋 About Me
 
-### 🚦 [Goli Transit (EZZ GO)](https://github.com/Turjo101365/Goli-Transit) · [Live ↗](https://frontend-nine-ashen-17.vercel.app)
-Multi-modal urban routing platform engineered to resolve Dhaka's mobility bottlenecks across narrow alleyways (*golis*), Metro Rail (MRT-6), and arterial roads. Computes multi-modal paths across car, bus, CNG, rickshaw, and walking using Dijkstra / A* with configurable mode-switch penalties over high-density road networks. Features dynamic fare estimation, 3D transit corridor simulations, and real-time disruption rerouting.
-
-`Node.js` `Express` `React` `Three.js` `Leaflet GIS` `MySQL` `Redis` `Zod`
-
----
-
-### ⚡ [GridWise](https://github.com/fairuz-anadi/gridWise) · [Live ↗](https://gridwise-hampton.onrender.com)
-Smart campus microgrid energy scheduling service uniting natural language processing, deterministic safety guardrails, and exact mathematical optimization. Decouples linguistic extraction from numerical optimization: an LLM parses unstructured operator directives into structured overrides, validates them via strict guardrails, and solves a 24-hour cost minimization schedule using a SciPy HiGHS linear programming solver across battery storage and solar tariffs.
-
-`Python` `FastAPI` `SciPy (HiGHS LP)` `NumPy` `Pydantic` `OpenAI / Groq` `React` `TypeScript` `Docker`  
-🏆 **BUP CSE Fest 2026 Software & AI Hackathon**
-
----
-
-### 🎓 [AcadIQ](https://github.com/Turjo101365/AcadIQ) · [Live ↗](https://acadiq-platform.onrender.com)
-AI-powered academic decision-support and question moderation platform. Audits syllabus coverage, balances Bloom's taxonomy, and detects historical exam redundancy. Features a zero-cloud local AI engine powered by Ollama for PDF RAG, alongside an automated Multi-LLM Jury evaluation pipeline cross-evaluating student answers against marking schemes across Qwen2.5, Phi3.5, and Mistral to detect scoring discrepancies.
-
-`TypeScript` `Node.js` `Express` `React` `Prisma ORM` `MySQL` `Ollama` `Docker Compose`  
-🏆 **AUST CSE Carnival AI Build Hackathon**
-
----
-
-### 🎪 [MELA](https://github.com/Turjo101365/MELA) · [Live ↗](https://mela.runasp.net)
-High-concurrency digital fair and commercial stall leasing platform engineered to eliminate double-booking race conditions during high-volume event surges. Built on a dual-ORM architecture pairing Dapper for high-speed stored procedures with Entity Framework Core for entity relations. Enforces atomic stall reservations using explicit SQL Server row-level update locks (`UPDLOCK, ROWLOCK`), admission capacity safety triggers, and automated xUnit CI/CD.
-
-`C#` `.NET 8` `ASP.NET Core MVC` `SQL Server 2022` `Dapper` `EF Core` `Tailwind CSS` `Docker`
-
----
-
-### 🫀 [Human Bio-Simulator 3D](https://github.com/Turjo101365/DNA) · [Live ↗](https://human-bio-simulator-dna.onrender.com)
-Zero-cloud, browser-native biomedical simulation platform integrating touchless computer vision with volumetric 3D anatomical rendering. Runs Google MediaPipe Vision compiled to WebAssembly directly on the client's GPU to track 21 hand landmarks for touchless rotation, zoom, and spatial freeze. Drives real-time Three.js shaders across five physiological systems (cardiac cycle, synaptic brain waves, lungs, visceral tract, 36-bp DNA double-helix uncoiling) with an on-device Ollama medical telemetry assistant.
-
-`JavaScript` `Three.js` `MediaPipe (WASM)` `React` `Ollama LLM` `Tailwind CSS`
-
----
-
-### 🍳 [FridgeMama (Leftover Chef)](https://github.com/Turjo101365/FridgeMama) · [Live ↗](https://fridgemama.vercel.app)
-Smart fridge vision and culinary companion that answers "what can I cook right now with what's in my fridge?". Integrates fine-tuned YOLO object detection models (`best.pt`) for ingredient identification, automated shelf-life prediction, and an overlap ranking engine that matches recipes to on-hand ingredients to reduce household food waste.
-
-`Python` `YOLO` `FastAPI` `React` `Tailwind CSS` `Adminer`
-
----
-
-### 💬 [OmniChat AI](https://github.com/Turjo101365/ai-chatbot-web)
-Modular conversational AI gateway and retrieval-augmented generation engine engineered to eliminate vendor lock-in. Unifies OpenRouter, Hugging Face Serverless, and Botpress behind an abstract provider layer. Includes a LangChain.js document processing pipeline that parses PDFs, performs recursive text splitting, and executes vector similarity searches with persistent session history backed by MySQL.
-
-`Node.js` `Express` `React` `LangChain.js` `MySQL` `Docker Compose` `Tailwind CSS`
-
----
-
-## 🔬 Empirical Research & Academic Work
-
-> *Status is stated as it stands. A submitted paper is listed as submitted, and a proposal as a proposal — neither is described as published work.*
-
-### 📄 [Is Quantization Language-Neutral? Tokenization Burden and Quantization Degradation in Open-Weight LLMs](https://github.com/fairuz-anadi/quantization)
-**Conference paper · Submitted — ICCIT (IEEE) 2026**  
-*Samprity Haque, Fairuz Anadi, Tanmoy Chowdhury Turjo · Dept. of CSE, Ahsanullah University of Science & Technology*  
-A controlled evaluation of three open-weight models (`Qwen2.5-3B-Instruct`, `Gemma-2-2b-it`, `BLOOMZ-3b`) at FP16, INT8, and NF4 across five South Asian languages (English, Bangla, Sinhala, Assamese, Nepali) using 900 parallel BELEBELE items (42,300 item-level paired scorings). Found that 4-bit degradation strongly rank-correlates with tokenization burden (ρ=+0.814) rather than model competence, while Sinhala loses 5.0 accuracy points more than English to NF4.
-
-`Python` `PyTorch` `bitsandbytes` `Hugging Face` `BELEBELE Benchmark`  
-[Code & data ↗](https://github.com/fairuz-anadi/quantization)
-
----
-
-### 📋 Cross-Site Robustness of Women Safety Detection
-**Poster presentation · Proposal — SEU REACT 2026**  
-Evaluating and improving vision-based detection across real-world CCTV deployments. Reframes surveillance from raw single-site accuracy to cross-site transferability. Represents scenes through behaviour rather than appearance (trajectories, pose, proxemic encirclement/isolation), learning domain-invariant features via adversarial domain alignment. Evaluated leave-one-domain-out with strict human-in-the-loop safeguards (no facial recognition, no gender classification, purely behaviour-based).
-
-`Computer Vision` `Domain Adaptation` `Adversarial Alignment` `Proxemic Cues` `CCTV Robustness`
-
----
-
-## 🛠️ Tech Stack
-
-**Languages**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
-
-**AI / Machine Learning & Optimization**  
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat&logo=ollama&logoColor=white)
-![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat&logo=google&logoColor=white)
-![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat&logo=scipy&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat&logo=huggingface&logoColor=black)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white)
-
-**Backend & Architecture**  
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat&logo=dotnet&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
-
-**Frontend & 3D**  
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat&logo=threedotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
-
-**Databases & Caching**  
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC292B?style=flat&logo=microsoftsqlserver&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white)
-
-**Tools & DevOps**  
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
-
----
-
-## 🏆 Hackathons & Recognition
-
-- 🥇 **Finalist**, BUP CSE Fest 2026 Software & AI Hackathon — *GridWise* (Campus Microgrid Optimization)
-- 🥇 **Finalist ( Top 20 / 600 )**, BUP CSE Fest 2026 Software & AI Hackathon — *FuelGuard* (Fuel Supply Simulator)
-- 🚀 **Finalist / Lead AI**, AUST CSE Carnival AI Build Hackathon — *AcadIQ* (Multi-LLM Jury & Local RAG Moderation)
+```yaml
+name:      Tanmoy Chowdhury Turjo
+role:      Full-stack & AI Systems Engineer
+education: 3rd-year CSE undergraduate @ AUST, Dhaka
+focus:     [precision, concurrency, real-world constraints]
+building:  [routing engines, LP optimization, transactional DBs, multi-LLM evaluation]
+motto:     "Most of what's here started at a hackathon and ended up deployed."
+```
 
 ---
 
@@ -144,15 +33,230 @@ Evaluating and improving vision-based detection across real-world CCTV deploymen
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Turjo101365&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" alt="GitHub Stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Turjo101365&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
+  <br/>
+  <img src="https://streak-stats.demolab.com?user=Turjo101365&theme=tokyonight&hide_border=true" height="165" alt="GitHub Streak" />
 </div>
 
 ---
 
+## 🛠️ Tech Stack
+
 <div align="center">
-  <p>Crafted by Tanmoy Chowdhury Turjo · Powered by code and caffeine ☕</p>
-  <p>
-    <a href="https://turjo-portfolio.onrender.com">Portfolio</a> &nbsp;•&nbsp;
-    <a href="mailto:turjo5892@gmail.com">Email</a> &nbsp;•&nbsp;
-    <a href="https://github.com/Turjo101365">GitHub</a>
-  </p>
+
+**Languages**<br/>
+<img src="https://skillicons.dev/icons?i=py,ts,js,cs,cpp,php&theme=dark" alt="Languages" />
+
+**Backend & Architecture**<br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,dotnet,fastapi,laravel&theme=dark" alt="Backend" />
+
+**Frontend & 3D**<br/>
+<img src="https://skillicons.dev/icons?i=react,vite,threejs,tailwind&theme=dark" alt="Frontend" />
+
+**Databases & Caching**<br/>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,redis,prisma&theme=dark" alt="Databases" />
+<img src="https://img.shields.io/badge/SQL_Server-CC292B?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" height="48" alt="SQL Server" />
+
+**Tools & DevOps**<br/>
+<img src="https://skillicons.dev/icons?i=docker,git,githubactions,linux,postman&theme=dark" alt="DevOps" />
+
+**AI / ML & Optimization**<br/>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+<img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
+<img src="https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=google&logoColor=white" alt="MediaPipe" />
+<img src="https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white" alt="SciPy" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
+<img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" />
+
+</div>
+
+---
+
+## 🏆 Hackathons & Recognition
+
+| | Event | Project | Achievement |
+|:-:|---|---|---|
+| 🥇 | BUP CSE Fest 2026 Software & AI Hackathon | **GridWise** — Campus Microgrid Optimization | Finalist |
+| 🥇 | BUP CSE Fest 2026 Software & AI Hackathon | **FuelGuard** — Fuel Supply Simulator | Finalist · Top 20 / 600 |
+| 🚀 | AUST CSE Carnival AI Build Hackathon | **AcadIQ** — Multi-LLM Jury & Local RAG Moderation | Finalist / Lead AI |
+
+---
+
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🚦 Goli Transit (EZZ GO)
+[![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github)](https://github.com/Turjo101365/Goli-Transit)
+[![Live](https://img.shields.io/badge/Live-Demo-22c55e?style=flat-square&logo=vercel&logoColor=white)](https://frontend-nine-ashen-17.vercel.app)
+
+Multi-modal urban routing for Dhaka — narrow alleyways (*golis*), Metro Rail (MRT-6) and arterial roads.
+
+- 🧭 Dijkstra / A* across car, bus, CNG, rickshaw & walking with mode-switch penalties
+- 💸 Dynamic fare estimation & real-time disruption rerouting
+- 🌆 3D transit corridor simulations
+
+<sub>`Node.js` `Express` `React` `Three.js` `Leaflet` `MySQL` `Redis` `Zod`</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### ⚡ GridWise
+[![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github)](https://github.com/fairuz-anadi/gridWise)
+[![Live](https://img.shields.io/badge/Live-Demo-22c55e?style=flat-square&logo=render&logoColor=white)](https://gridwise-hampton.onrender.com)
+![Hackathon](https://img.shields.io/badge/🏆-BUP_CSE_Fest_2026-f59e0b?style=flat-square)
+
+Smart campus microgrid energy scheduler uniting NLP, safety guardrails and exact optimization.
+
+- 🗣️ LLM parses operator directives into structured overrides
+- 🛡️ Deterministic guardrails validate every override
+- 📉 24-hour cost minimization via SciPy HiGHS LP (battery + solar tariffs)
+
+<sub>`Python` `FastAPI` `SciPy` `NumPy` `Pydantic` `OpenAI/Groq` `React` `TypeScript` `Docker`</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🎓 AcadIQ
+[![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github)](https://github.com/Turjo101365/AcadIQ)
+[![Live](https://img.shields.io/badge/Live-Demo-22c55e?style=flat-square&logo=render&logoColor=white)](https://acadiq-platform.onrender.com)
+![Hackathon](https://img.shields.io/badge/🏆-AUST_CSE_Carnival-f59e0b?style=flat-square)
+
+AI-powered academic decision-support & question moderation platform.
+
+- 📚 Syllabus coverage audits & Bloom's taxonomy balancing
+- 🔁 Historical exam redundancy detection
+- 🧑‍⚖️ Multi-LLM Jury (Qwen2.5 · Phi3.5 · Mistral) flags scoring discrepancies
+- 🔒 Zero-cloud local PDF RAG via Ollama
+
+<sub>`TypeScript` `Node.js` `Express` `React` `Prisma` `MySQL` `Ollama` `Docker Compose`</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### 🎪 MELA
+[![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github)](https://github.com/Turjo101365/MELA)
+[![Live](https://img.shields.io/badge/Live-Demo-22c55e?style=flat-square&logo=dotnet&logoColor=white)](https://mela.runasp.net)
+
+High-concurrency digital fair & stall leasing platform that eliminates double-booking under surge load.
+
+- 🔐 Atomic reservations with SQL Server `UPDLOCK, ROWLOCK`
+- ⚙️ Dual-ORM: Dapper stored procedures + EF Core relations
+- 🚧 Capacity safety triggers & automated xUnit CI/CD
+
+<sub>`C#` `.NET 8` `ASP.NET Core MVC` `SQL Server 2022` `Dapper` `EF Core` `Tailwind` `Docker`</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🫀 Human Bio-Simulator 3D
+[![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github)](https://github.com/Turjo101365/DNA)
+[![Live](https://img.shields.io/badge/Live-Demo-22c55e?style=flat-square&logo=render&logoColor=white)](https://human-bio-simulator-dna.onrender.com)
+
+Zero-cloud, browser-native biomedical simulation with touchless control.
+
+- ✋ MediaPipe (WASM) tracks 21 hand landmarks — rotate, zoom, freeze
+- 🧬 Real-time Three.js shaders: heart, brain, lungs, gut, DNA uncoiling
+- 🩺 On-device Ollama medical telemetry assistant
+
+<sub>`JavaScript` `Three.js` `MediaPipe` `React` `Ollama` `Tailwind`</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### 🍳 FridgeMama (Leftover Chef)
+[![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github)](https://github.com/Turjo101365/FridgeMama)
+[![Live](https://img.shields.io/badge/Live-Demo-22c55e?style=flat-square&logo=vercel&logoColor=white)](https://fridgemama.vercel.app)
+
+*"What can I cook right now with what's in my fridge?"*
+
+- 👁️ Fine-tuned YOLO model for ingredient detection
+- ⏳ Automated shelf-life prediction
+- 🥘 Overlap ranking engine matches recipes to on-hand ingredients
+
+<sub>`Python` `YOLO` `FastAPI` `React` `Tailwind` `Adminer`</sub>
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 💬 OmniChat AI
+[![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github)](https://github.com/Turjo101365/ai-chatbot-web)
+
+Modular conversational AI gateway & RAG engine built to eliminate vendor lock-in — unifies **OpenRouter**, **Hugging Face Serverless** and **Botpress** behind one provider layer, with a LangChain.js pipeline (PDF parsing → recursive splitting → vector similarity search) and persistent MySQL session history.
+
+<sub>`Node.js` `Express` `React` `LangChain.js` `MySQL` `Docker Compose` `Tailwind`</sub>
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🔬 Research & Academic Work
+
+> [!NOTE]
+> Status is stated as it stands. A submitted paper is listed as submitted, and a proposal as a proposal — neither is described as published work.
+
+<table>
+<tr>
+<td valign="top">
+
+#### 📄 [Is Quantization Language-Neutral? Tokenization Burden and Quantization Degradation in Open-Weight LLMs](https://github.com/fairuz-anadi/quantization)
+
+![Status](https://img.shields.io/badge/Status-Submitted-3b82f6?style=flat-square)
+![Venue](https://img.shields.io/badge/ICCIT_(IEEE)-2026-00629B?style=flat-square&logo=ieee&logoColor=white)
+[![Code](https://img.shields.io/badge/Code_&_Data-181717?style=flat-square&logo=github)](https://github.com/fairuz-anadi/quantization)
+
+*Samprity Haque, Fairuz Anadi, **Tanmoy Chowdhury Turjo** · Dept. of CSE, AUST*
+
+Controlled evaluation of `Qwen2.5-3B-Instruct`, `Gemma-2-2b-it` and `BLOOMZ-3b` at **FP16 / INT8 / NF4** across English, Bangla, Sinhala, Assamese and Nepali — 900 parallel BELEBELE items, 42,300 paired scorings.
+
+| Key finding | Result |
+|---|---|
+| 4-bit degradation vs. tokenization burden | **ρ = +0.814** (rank correlation) |
+| Sinhala vs. English NF4 accuracy loss | **5.0 points** more |
+
+<sub>`Python` `PyTorch` `bitsandbytes` `Hugging Face` `BELEBELE`</sub>
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+#### 📋 Cross-Site Robustness of Women Safety Detection
+
+![Status](https://img.shields.io/badge/Status-Proposal-a855f7?style=flat-square)
+![Venue](https://img.shields.io/badge/Poster-SEU_REACT_2026-64748b?style=flat-square)
+
+Reframes surveillance from single-site accuracy to **cross-site transferability**. Scenes are represented through behaviour, not appearance (trajectories, pose, proxemic encirclement/isolation), with domain-invariant features learned via adversarial alignment and leave-one-domain-out evaluation.
+
+🛡️ *Strict human-in-the-loop safeguards — no facial recognition, no gender classification, purely behaviour-based.*
+
+<sub>`Computer Vision` `Domain Adaptation` `Adversarial Alignment` `Proxemic Cues`</sub>
+
+</td>
+</tr>
+</table>
+
+---
+
+<!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
+<div align="center">
+
+<a href="https://turjo-portfolio.onrender.com"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="mailto:turjo5892@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://github.com/Turjo101365"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+
+<sub>Crafted by Tanmoy Chowdhury Turjo · Powered by code and caffeine ☕</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:1e3a8a,100:0f172a&height=110&section=footer" width="100%" alt="Footer" />
+
 </div>
