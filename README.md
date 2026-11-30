@@ -6,6 +6,7 @@
 <p>
   <a href="https://turjo-portfolio.onrender.com"><img src="https://img.shields.io/badge/Portfolio-turjo--portfolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="mailto:turjo5892@gmail.com"><img src="https://img.shields.io/badge/Email-turjo5892@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/tanmoy-chowdhury-turjo-62386644a/"><img src="https://img.shields.io/badge/LinkedIn-Tanmoy_Chowdhury_Turjo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <img src="https://komarev.com/ghpvc/?username=Turjo101365&style=for-the-badge&color=1e3a8a&label=Profile+Views" alt="Profile views" />
 </p>
 
@@ -251,6 +252,7 @@ Reframes surveillance from single-site accuracy to **cross-site transferability*
 
 <a href="https://turjo-portfolio.onrender.com"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 <a href="mailto:turjo5892@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/tanmoy-chowdhury-turjo-62386644a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://github.com/Turjo101365"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
 
 <sub>Crafted by Tanmoy Chowdhury Turjo · Powered by code and caffeine ☕</sub>
