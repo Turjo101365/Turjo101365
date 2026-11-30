@@ -20,6 +20,7 @@ role:      Full-stack & AI Systems Engineer
 education: 3rd-year CSE undergraduate @ AUST, Dhaka
 focus:     [precision, concurrency, real-world constraints]
 building:  [routing engines, LP optimization, transactional DBs, multi-LLM evaluation]
+latest:    "RELAY — AI agent wallet @ 2026 Shenzhen International FinTechathon"
 motto:     "Most of what's here started at a hackathon and ended up deployed."
 ```
 
@@ -71,8 +72,14 @@ motto:     "Most of what's here started at a hackathon and ended up deployed."
 
 ## 🏆 Hackathons & Recognition
 
+> [!IMPORTANT]
+> 🌏 **International — 2026 Shenzhen International FinTechathon** · Topic F: *Agent Wallet*
+> Built **[RELAY (AgentWallet)](https://github.com/Turjo101365/AgentWallet)** — an AI treasury agent that plans and pays only inside owner-signed limits enforced by a smart contract on Ethereum Sepolia.
+> [Live evidence ↗](https://agentwallet-judge.vercel.app/evidence) · 26/26 public security checks · 390 tests passed
+
 | | Event | Project | Achievement |
 |:-:|---|---|---|
+| 🌏 | **2026 Shenzhen International FinTechathon** — Topic F: Agent Wallet | **RELAY (AgentWallet)** — AI Treasury Agent on Ethereum | International Entry |
 | 🥇 | BUP CSE Fest 2026 Software & AI Hackathon | **GridWise** — Campus Microgrid Optimization | Finalist |
 | 🥇 | BUP CSE Fest 2026 Software & AI Hackathon | **FuelGuard** — Fuel Supply Simulator | Finalist · Top 20 / 600 |
 | 🚀 | AUST CSE Carnival AI Build Hackathon | **AcadIQ** — Multi-LLM Jury & Local RAG Moderation | Finalist / Lead AI |
@@ -96,6 +103,40 @@ Multi-modal urban routing for Dhaka — narrow alleyways (*golis*), Metro Rail (
 - 🌆 3D transit corridor simulations
 
 <sub>`Node.js` `Express` `React` `Three.js` `Leaflet` `MySQL` `Redis` `Zod`</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### ⛽ FuelGuard
+[![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github)](https://github.com/fairuz-anadi/bup_hampton)
+[![Live](https://img.shields.io/badge/Live-Demo-22c55e?style=flat-square&logo=render&logoColor=white)](https://fuelguard-mission-control.onrender.com)
+![Hackathon](https://img.shields.io/badge/🏆-Top_20_/_600-f59e0b?style=flat-square)
+
+Resilient decision-support system for fuel supply operations, built for the BUP CSE Fest 2026 finals (runs only against the organizer's simulator).
+
+- 🛡️ Retries, circuit breaker & last-good snapshot — 0 operator errors in 7,913 requests at 25% simulator faults
+- 🧠 Detect → LightGBM forecast → LP / greedy → digital twin, with a safety-first RL candidate generator
+- ✅ Human-in-the-loop approvals, LangGraph copilot + RAG, Prometheus / Grafana / k6
+
+<sub>`Python` `FastAPI` `React` `TypeScript` `PostgreSQL` `LangGraph` `LightGBM` `Docker`</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 💳 RELAY (AgentWallet)
+[![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github)](https://github.com/Turjo101365/AgentWallet)
+[![Live](https://img.shields.io/badge/Live-Evidence-22c55e?style=flat-square&logo=vercel&logoColor=white)](https://agentwallet-judge.vercel.app/evidence)
+![FinTechathon](https://img.shields.io/badge/Shenzhen_FinTechathon_2026-Topic_F-0ea5e9?style=flat-square)
+
+AI treasury agent that can plan and pay — only inside limits the owner signed and a smart contract enforces (Ethereum Sepolia testnet).
+
+- 🤖 17 typed agent tools; amounts & allow/deny decided by a 14-check deterministic risk engine
+- ✍️ Owner approves via EIP-712 signature or a bounded grant; `AgentWallet.sol` re-verifies on-chain
+- 🔍 26/26 public security checks incl. 6 refused attacks · 390 tests passed
+
+<sub>`Solidity` `Hardhat` `EIP-712` `Node.js` `Express` `React` `PostgreSQL` `LLM tools`</sub>
 
 </td>
 <td width="50%" valign="top">
@@ -152,21 +193,6 @@ High-concurrency digital fair & stall leasing platform that eliminates double-bo
 <tr>
 <td width="50%" valign="top">
 
-### 🫀 Human Bio-Simulator 3D
-[![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github)](https://github.com/Turjo101365/DNA)
-[![Live](https://img.shields.io/badge/Live-Demo-22c55e?style=flat-square&logo=render&logoColor=white)](https://human-bio-simulator-dna.onrender.com)
-
-Zero-cloud, browser-native biomedical simulation with touchless control.
-
-- ✋ MediaPipe (WASM) tracks 21 hand landmarks — rotate, zoom, freeze
-- 🧬 Real-time Three.js shaders: heart, brain, lungs, gut, DNA uncoiling
-- 🩺 On-device Ollama medical telemetry assistant
-
-<sub>`JavaScript` `Three.js` `MediaPipe` `React` `Ollama` `Tailwind`</sub>
-
-</td>
-<td width="50%" valign="top">
-
 ### 🍳 FridgeMama (Leftover Chef)
 [![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github)](https://github.com/Turjo101365/leftover-chef)
 [![Live](https://img.shields.io/badge/Live-Demo-22c55e?style=flat-square&logo=vercel&logoColor=white)](https://fridgemama.vercel.app)
@@ -178,6 +204,21 @@ Zero-cloud, browser-native biomedical simulation with touchless control.
 - 🥘 Overlap ranking engine matches recipes to on-hand ingredients
 
 <sub>`Python` `YOLO` `FastAPI` `React` `Tailwind` `Adminer`</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### 🫀 Human Bio-Simulator 3D
+[![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github)](https://github.com/Turjo101365/DNA)
+[![Live](https://img.shields.io/badge/Live-Demo-22c55e?style=flat-square&logo=render&logoColor=white)](https://human-bio-simulator-dna.onrender.com)
+
+Zero-cloud, browser-native biomedical simulation with touchless control.
+
+- ✋ MediaPipe (WASM) tracks 21 hand landmarks — rotate, zoom, freeze
+- 🧬 Real-time Three.js shaders: heart, brain, lungs, gut, DNA uncoiling
+- 🩺 On-device Ollama medical telemetry assistant
+
+<sub>`JavaScript` `Three.js` `MediaPipe` `React` `Ollama` `Tailwind`</sub>
 
 </td>
 </tr>
