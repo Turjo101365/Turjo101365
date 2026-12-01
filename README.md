@@ -17,7 +17,7 @@
 ```yaml
 name:      Tanmoy Chowdhury Turjo
 role:      Full-stack & AI Systems Engineer
-education: 3rd-year CSE undergraduate @ AUST, Dhaka
+education: 4th-year CSE Undergraduate Student @ AUST, Dhaka
 focus:     [precision, concurrency, real-world constraints]
 building:  [routing engines, LP optimization, transactional DBs, multi-LLM evaluation]
 latest:    "RELAY — AI agent wallet @ 2026 Shenzhen International FinTechathon"
