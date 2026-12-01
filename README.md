@@ -208,23 +208,6 @@ High-concurrency digital fair & stall leasing platform that eliminates double-bo
 </td>
 <td width="50%" valign="top">
 
-### 🫀 Human Bio-Simulator 3D
-[![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github)](https://github.com/Turjo101365/DNA)
-[![Live](https://img.shields.io/badge/Live-Demo-22c55e?style=flat-square&logo=render&logoColor=white)](https://human-bio-simulator-dna.onrender.com)
-
-Zero-cloud, browser-native biomedical simulation with touchless control.
-
-- ✋ MediaPipe (WASM) tracks 21 hand landmarks — rotate, zoom, freeze
-- 🧬 Real-time Three.js shaders: heart, brain, lungs, gut, DNA uncoiling
-- 🩺 On-device Ollama medical telemetry assistant
-
-<sub>`JavaScript` `Three.js` `MediaPipe` `React` `Ollama` `Tailwind`</sub>
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
 ### 🛒 ElectroMart
 [![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github)](https://github.com/Turjo101365/Electromart)
 [![Live](https://img.shields.io/badge/Live-Demo-22c55e?style=flat-square&logo=render&logoColor=white)](https://electromart700.onrender.com)
