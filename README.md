@@ -80,6 +80,8 @@ motto:     "Most of what's here started at a hackathon and ended up deployed."
 | | Event | Project | Achievement |
 |:-:|---|---|---|
 | 🌏 | **2026 Shenzhen International FinTechathon** — Topic F: Agent Wallet | **RELAY (AgentWallet)** — AI Treasury Agent on Ethereum | International Entry |
+| 🛰️ | **NASA Space Apps Challenge 2026** — Harmonization of MODIS and VIIRS Hot Spots | **EarthPulse 3D** — Wildfire Hotspot Intelligence | **Finalist** |
+| 🌱 | Aethermind 2026 — BRAC University | **AgroOrbit** — Crop-Rotation Planner | Team Lead · Team Last Call |
 | 🥇 | BUP CSE Fest 2026 Software & AI Hackathon | **GridWise** — Campus Microgrid Optimization | Finalist |
 | 🥇 | BUP CSE Fest 2026 Software & AI Hackathon | **FuelGuard** — Fuel Supply Simulator | Finalist · Top 20 / 600 |
 | 🚀 | AUST CSE Carnival AI Build Hackathon | **AcadIQ** — Multi-LLM Jury & Local RAG Moderation | Finalist / Lead AI |
@@ -137,6 +139,38 @@ AI treasury agent that can plan and pay — only inside limits the owner signed 
 - 🔍 26/26 public security checks incl. 6 refused attacks · 390 tests passed
 
 <sub>`Solidity` `Hardhat` `EIP-712` `Node.js` `Express` `React` `PostgreSQL` `LLM tools`</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### 🛰️ EarthPulse 3D
+[![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github)](https://github.com/Turjo101365/EarthPulse)
+![NASA](https://img.shields.io/badge/🏆-NASA_Space_Apps_2026_Finalist-0B3D91?style=flat-square)
+
+Harmonizes NASA **MODIS** and **VIIRS** fire hotspots into one wildfire intelligence platform on a 3D CesiumJS globe — built for the NASA Space Apps Challenge 2026.
+
+- 🔗 Footprint-aware MODIS ↔ VIIRS matcher (benchmark F1 0.997) and a harmonized burning-activity calendar
+- 🤖 Random Forest classifier, GRU 24 h forecast, Isolation Forest anomalies, DQN / PPO fire-response planning
+- 🧭 LangGraph multi-agent copilot, live FIRMS ingestion, LOD clustering & hand-gesture navigation
+
+<sub>`Python` `FastAPI` `CesiumJS` `NASA FIRMS` `scikit-learn` `PyTorch` `LangGraph` `Docker`</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🌾 AgroOrbit
+[![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github)](https://github.com/Turjo101365/AgroOrbit)
+![Aethermind](https://img.shields.io/badge/Aethermind_2026-BRAC_University-0f766e?style=flat-square)
+
+*"Test next season before you plant it."* Bilingual crop-rotation planner for Bangladeshi farmers — built by Team Last Call (team lead) for Aethermind 2026.
+
+- ⚖️ Compare rotations on 5 weighted factors: climate, water, soil, crop fit, income
+- 🌧️ Rainfall stress test (−10 % to −40 %) with an Adaptation Margin per plan
+- 🛰️ 30 years of NASA POWER climate data · Bangla / English · light & dark
+
+<sub>`React 19` `TypeScript` `Vite` `React Router` `NASA POWER`</sub>
 
 </td>
 <td width="50%" valign="top">
