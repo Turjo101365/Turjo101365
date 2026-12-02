@@ -29,10 +29,10 @@ motto:     "Most of what's here started at a hackathon and ended up deployed."
 ## 📊 GitHub Activity
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Turjo101365&theme=tokyonight" height="165" alt="GitHub Stats" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Turjo101365&theme=tokyonight" height="165" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Turjo101365&theme=midnight_purple" height="165" alt="GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Turjo101365&theme=midnight_purple" height="165" alt="Top Languages" />
   <br/>
-  <img src="https://streak-stats.demolab.com?user=Turjo101365&theme=tokyonight&hide_border=true" height="165" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=Turjo101365&hide_border=true&background=000000&stroke=2D1B4E&ring=A855F7&fire=A855F7&currStreakNum=FFFFFF&sideNums=C084FC&currStreakLabel=C084FC&sideLabels=A1A1AA&dates=71717A" height="165" alt="GitHub Streak" />
 </div>
 
 ---
