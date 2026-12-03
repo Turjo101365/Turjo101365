@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="104" height="112" viewBox="0 0 104 112" role="img" aria-label="ethers.js">
+<title>ethers.js</title>
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22201f"/><stop offset="1" stop-color="#171615"/></linearGradient></defs>
+<rect x="10.5" y="10.5" width="83" height="83" rx="18" fill="url(#g)" stroke="#3a3734"/>
+<rect x="38" y="10" width="28" height="2" rx="1" fill="#EF4444"/>
+<svg x="32" y="32" width="40" height="40" viewBox="0 0 24 24"><path fill="#929ad0" d="M24 17.443c-12.547 1.64-21.503 3.61-21.636-4.474 0 0 .274-3.133 4.116-3.33 0 0 .13-2.782 3.065-3.097 1.578-.171 3.37 1.454 3.565 3.165 0 0 3.883-.719 4.051 3.067.059 1.32-.238 3.563-3.983 3.465 0 0-2.167-.294-2.461-3.644-.61 6.485 8.767 6.108 8.902.218.06-2.547-1.572-5.167-5.246-4.676-2.014-5.066-7.375-4.775-9.37-.076-2.854 0-5.035 2.196-5.003 5.064.11 9.23 12.954 6.447 24 4.318Z"/></svg>
+<rect x="2" y="95" width="100" height="16" rx="8" fill="#171615"/>
+<text x="52" y="107" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#ECEBE9">ethers.js</text>
+</svg>
