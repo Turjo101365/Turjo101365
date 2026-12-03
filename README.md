@@ -60,8 +60,8 @@ motto:     "Most of what's here started at a hackathon and ended up deployed."
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Turjo101365&amp;theme=github_dark&amp;utcOffset=6" alt="Bar chart: commits by hour of day (UTC+6)" width="49%"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Turjo101365&amp;theme=github_dark" alt="Pie chart: repositories per language" width="49%"/>
+<img src="./assets/stats/hours.svg" alt="Bar chart: commits by hour of day (UTC+6)" width="49%"/>
+<img src="./assets/stats/languages.svg" alt="Pie chart: languages by code size" width="49%"/>
 
 <br/><br/>
 
@@ -70,9 +70,9 @@ motto:     "Most of what's here started at a hackathon and ended up deployed."
 
 <br/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Turjo101365&amp;theme=github_dark" alt="Contribution history chart" width="100%"/>
+<img src="./assets/stats/monthly.svg" alt="Bar chart: contributions per month" width="100%"/>
 
-<sub>Top row and history are live from GitHub; the domain and hackathon charts are drawn from the projects and recognition listed in this README.</sub>
+<sub>Commit, language and monthly charts are rebuilt daily from GitHub by a workflow in this repo; the domain and hackathon charts are drawn from the projects and recognition listed in this README.</sub>
 
 </div>
 
@@ -521,8 +521,7 @@ Reframes surveillance from single-site accuracy to **cross-site transferability*
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Turjo101365&amp;theme=github_dark" alt="GitHub statistics" width="49%"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Turjo101365&amp;theme=github_dark" alt="Pie chart: top languages by commit" width="49%"/>
+<img src="./assets/stats/overview.svg" alt="GitHub statistics" width="70%"/>
 
 <br/><br/>
 
