@@ -78,171 +78,6 @@ motto:     "Most of what's here started at a hackathon and ended up deployed."
 
 <div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&amp;color=B91C1C&amp;height=2&amp;section=header" alt="" width="100%"/></div>
 
-## ⚡ Tech Stack & Expertise
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=18&amp;duration=3000&amp;pause=1000&amp;color=F87171&amp;center=true&amp;vCenter=true&amp;repeat=true&amp;width=820&amp;height=46&amp;lines=Every%20tool%20below%20shipped%20in%20a%20real%20project.;Full%20stack%20%C2%B7%20AI%20%2F%20ML%20%C2%B7%20Optimization%20%C2%B7%20Web3%20%C2%B7%20Earth%20data" alt="Animated tech stack intro"/>
-
-<br/>
-
-### 「 💻 Programming Languages 」
-
-<img src="assets/stack/python.svg" width="78" alt="Python" title="Python"/>
-<img src="assets/stack/typescript.svg" width="78" alt="TypeScript" title="TypeScript"/>
-<img src="assets/stack/javascript.svg" width="78" alt="JavaScript" title="JavaScript"/>
-<img src="assets/stack/csharp.svg" width="78" alt="C#" title="C#"/>
-<img src="assets/stack/cpp.svg" width="78" alt="C++" title="C++"/>
-<img src="assets/stack/php.svg" width="78" alt="PHP" title="PHP"/>
-<img src="assets/stack/solidity.svg" width="78" alt="Solidity" title="Solidity"/>
-<img src="assets/stack/html.svg" width="78" alt="HTML5" title="HTML5"/>
-<img src="assets/stack/css.svg" width="78" alt="CSS" title="CSS"/>
-<img src="assets/stack/bash.svg" width="78" alt="Bash" title="Bash"/>
-
-<br/>
-
-### 「 🎨 Frontend, 3D & Maps 」
-
-<img src="assets/stack/react.svg" width="78" alt="React" title="React"/>
-<img src="assets/stack/vite.svg" width="78" alt="Vite" title="Vite"/>
-<img src="assets/stack/threejs.svg" width="78" alt="Three.js" title="Three.js"/>
-<img src="assets/stack/tailwind.svg" width="78" alt="Tailwind" title="Tailwind"/>
-<img src="assets/stack/reactrouter.svg" width="78" alt="React Router" title="React Router"/>
-<img src="assets/stack/cesium.svg" width="78" alt="CesiumJS" title="CesiumJS"/>
-<img src="assets/stack/leaflet.svg" width="78" alt="Leaflet" title="Leaflet"/>
-<img src="assets/stack/mediapipe.svg" width="78" alt="MediaPipe" title="MediaPipe"/>
-<img src="assets/stack/pwa.svg" width="78" alt="PWA" title="PWA"/>
-
-<br/>
-
-### 「 ⚙️ Backend & APIs 」
-
-<img src="assets/stack/nodejs.svg" width="78" alt="Node.js" title="Node.js"/>
-<img src="assets/stack/express.svg" width="78" alt="Express" title="Express"/>
-<img src="assets/stack/aspnetcore.svg" width="78" alt="ASP.NET Core" title="ASP.NET Core"/>
-<img src="assets/stack/fastapi.svg" width="78" alt="FastAPI" title="FastAPI"/>
-<img src="assets/stack/laravel.svg" width="78" alt="Laravel" title="Laravel"/>
-<img src="assets/stack/efcore.svg" width="78" alt="EF Core" title="EF Core"/>
-<br/>
-<img src="assets/stack/dapper.svg" width="78" alt="Dapper" title="Dapper"/>
-<img src="assets/stack/pydantic.svg" width="78" alt="Pydantic" title="Pydantic"/>
-<img src="assets/stack/zod.svg" width="78" alt="Zod" title="Zod"/>
-<img src="assets/stack/jwt.svg" width="78" alt="JWT" title="JWT"/>
-<img src="assets/stack/rest-sse.svg" width="78" alt="REST + SSE" title="REST + SSE"/>
-
-<br/>
-
-### 「 🗄️ Databases & Caching 」
-
-<img src="assets/stack/mysql.svg" width="78" alt="MySQL" title="MySQL"/>
-<img src="assets/stack/postgresql.svg" width="78" alt="PostgreSQL" title="PostgreSQL"/>
-<img src="assets/stack/sqlserver.svg" width="78" alt="SQL Server" title="SQL Server"/>
-<img src="assets/stack/redis.svg" width="78" alt="Redis" title="Redis"/>
-<img src="assets/stack/prisma.svg" width="78" alt="Prisma" title="Prisma"/>
-<img src="assets/stack/sqlite.svg" width="78" alt="SQLite" title="SQLite"/>
-<img src="assets/stack/pgvector.svg" width="78" alt="pgvector" title="pgvector"/>
-<img src="assets/stack/row-locking.svg" width="78" alt="Row locking" title="Row locking"/>
-
-<br/>
-
-### 「 🤖 AI / ML & Data Science 」
-
-<img src="assets/stack/pytorch.svg" width="78" alt="PyTorch" title="PyTorch"/>
-<img src="assets/stack/sklearn.svg" width="78" alt="scikit-learn" title="scikit-learn"/>
-<img src="assets/stack/numpy.svg" width="78" alt="NumPy" title="NumPy"/>
-<img src="assets/stack/scipy.svg" width="78" alt="SciPy" title="SciPy"/>
-<img src="assets/stack/lightgbm.svg" width="78" alt="LightGBM" title="LightGBM"/>
-<img src="assets/stack/xgboost.svg" width="78" alt="XGBoost" title="XGBoost"/>
-<img src="assets/stack/yolov8.svg" width="78" alt="YOLOv8" title="YOLOv8"/>
-<img src="assets/stack/huggingface.svg" width="78" alt="Hugging Face" title="Hugging Face"/>
-<img src="assets/stack/bitsandbytes.svg" width="78" alt="bitsandbytes" title="bitsandbytes"/>
-<img src="assets/stack/gymnasium.svg" width="78" alt="Gymnasium" title="Gymnasium"/>
-
-<br/>
-
-### 「 🧠 LLMs, RAG & Agents 」
-
-<img src="assets/stack/langchain.svg" width="78" alt="LangChain" title="LangChain"/>
-<img src="assets/stack/langgraph.svg" width="78" alt="LangGraph" title="LangGraph"/>
-<img src="assets/stack/langsmith.svg" width="78" alt="LangSmith" title="LangSmith"/>
-<img src="assets/stack/ollama.svg" width="78" alt="Ollama" title="Ollama"/>
-<img src="assets/stack/openai.svg" width="78" alt="OpenAI API" title="OpenAI API"/>
-<img src="assets/stack/claude.svg" width="78" alt="Claude API" title="Claude API"/>
-<img src="assets/stack/llm-jury.svg" width="78" alt="Multi-LLM jury" title="Multi-LLM jury"/>
-
-<br/>
-
-### 「 📐 Optimization & Algorithms 」
-
-<img src="assets/stack/highs-lp.svg" width="78" alt="HiGHS LP" title="HiGHS LP"/>
-<img src="assets/stack/dijkstra.svg" width="78" alt="Dijkstra / A*" title="Dijkstra / A*"/>
-<img src="assets/stack/graph-routing.svg" width="78" alt="Graph routing" title="Graph routing"/>
-<img src="assets/stack/dqn-ppo.svg" width="78" alt="DQN / PPO" title="DQN / PPO"/>
-<img src="assets/stack/digital-twin.svg" width="78" alt="Digital twin" title="Digital twin"/>
-<img src="assets/stack/h3.svg" width="78" alt="H3 geo index" title="H3 geo index"/>
-
-<br/>
-
-### 「 ⛓️ Web3 & Smart Contracts 」
-
-<img src="assets/stack/solidity.svg" width="78" alt="Solidity" title="Solidity"/>
-<img src="assets/stack/ethereum.svg" width="78" alt="Sepolia" title="Sepolia"/>
-<img src="assets/stack/hardhat.svg" width="78" alt="Hardhat" title="Hardhat"/>
-<img src="assets/stack/ethers.svg" width="78" alt="ethers.js" title="ethers.js"/>
-<img src="assets/stack/eip712.svg" width="78" alt="EIP-712" title="EIP-712"/>
-<img src="assets/stack/siwe.svg" width="78" alt="SIWE" title="SIWE"/>
-
-<br/>
-
-### 「 🔧 DevOps, Cloud & Observability 」
-
-<img src="assets/stack/docker.svg" width="78" alt="Docker" title="Docker"/>
-<img src="assets/stack/git.svg" width="78" alt="Git" title="Git"/>
-<img src="assets/stack/github.svg" width="78" alt="GitHub" title="GitHub"/>
-<img src="assets/stack/githubactions.svg" width="78" alt="Actions" title="Actions"/>
-<img src="assets/stack/linux.svg" width="78" alt="Linux" title="Linux"/>
-<img src="assets/stack/nginx.svg" width="78" alt="Nginx" title="Nginx"/>
-<img src="assets/stack/postman.svg" width="78" alt="Postman" title="Postman"/>
-<img src="assets/stack/vercel.svg" width="78" alt="Vercel" title="Vercel"/>
-<br/>
-<img src="assets/stack/render.svg" width="78" alt="Render" title="Render"/>
-<img src="assets/stack/prometheus.svg" width="78" alt="Prometheus" title="Prometheus"/>
-<img src="assets/stack/grafana.svg" width="78" alt="Grafana" title="Grafana"/>
-<img src="assets/stack/k6.svg" width="78" alt="k6" title="k6"/>
-<img src="assets/stack/xunit.svg" width="78" alt="xUnit" title="xUnit"/>
-<img src="assets/stack/vitest.svg" width="78" alt="Vitest" title="Vitest"/>
-<img src="assets/stack/playwright.svg" width="78" alt="Playwright" title="Playwright"/>
-
-<br/>
-
-<!-- ═══════════════════════ AT A GLANCE ═══════════════════════ -->
-### 「 🎯 All Technologies at a Glance 」
-
-<img src="https://skillicons.dev/icons?i=py,ts,js,cs,cpp,php,solidity,react,vite,threejs,tailwind,nodejs,express,dotnet,fastapi,laravel,mysql,postgres,redis,prisma,sqlite,pytorch,sklearn,docker,git,github,githubactions,linux,nginx,postman,vercel,prometheus,grafana&amp;theme=dark&amp;perline=12" alt="All technologies"/>
-
-<br/><br/>
-
-<!-- ═══════════════════════ CORE COMPETENCIES ═══════════════════════ -->
-### 「 ⚡ Core Competencies — where I used them 」
-
-| 🏷️ Area | 🛠️ What I do | 📍 Shipped in |
-| :-- | :-- | :-- |
-| **Routing & graphs** | Multi-modal Dijkstra / A* with mode-switch penalties | EZZ GO (Goli Transit) |
-| **Optimization** | Exact LP schedules with SciPy HiGHS, deterministic guardrails | GridWise, FuelGuard |
-| **Concurrency & data integrity** | `UPDLOCK, ROWLOCK`, triggers, idempotent writes | MELA, FuelGuard |
-| **AI agents & LLMs** | LangGraph multi-agent copilots, multi-LLM juries, tool-calling agents | EarthPulse 3D, AcadIQ, RELAY |
-| **Machine learning** | RF / GRU / Isolation Forest, LightGBM forecasts, DQN / PPO | EarthPulse 3D, FuelGuard |
-| **Computer vision** | Fine-tuned YOLOv8n, MediaPipe hand tracking | FridgeMama, EarthPulse 3D |
-| **Earth observation** | NASA FIRMS MODIS ↔ VIIRS harmonization, NASA POWER climate data | EarthPulse 3D, AgroOrbit |
-| **Web3** | Solidity contract with EIP-712 signatures and bounded grants | RELAY (AgentWallet) |
-| **Research** | LLM quantization (FP16 / INT8 / NF4) across 5 languages | ICCIT 2026 submission |
-
-</div>
-
-<br/>
-
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&amp;color=B91C1C&amp;height=2&amp;section=header" alt="" width="100%"/></div>
-
 ## 🚀 Featured Projects
 
 <div align="center">
@@ -485,6 +320,171 @@ motto:     "Most of what's here started at a hackathon and ended up deployed."
 </td>
 </tr>
 </table>
+
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&amp;color=B91C1C&amp;height=2&amp;section=header" alt="" width="100%"/></div>
+
+## ⚡ Tech Stack & Expertise
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=18&amp;duration=3000&amp;pause=1000&amp;color=F87171&amp;center=true&amp;vCenter=true&amp;repeat=true&amp;width=820&amp;height=46&amp;lines=Every%20tool%20below%20shipped%20in%20a%20real%20project.;Full%20stack%20%C2%B7%20AI%20%2F%20ML%20%C2%B7%20Optimization%20%C2%B7%20Web3%20%C2%B7%20Earth%20data" alt="Animated tech stack intro"/>
+
+<br/>
+
+### 「 💻 Programming Languages 」
+
+<img src="assets/stack/python.svg" width="78" alt="Python" title="Python"/>
+<img src="assets/stack/typescript.svg" width="78" alt="TypeScript" title="TypeScript"/>
+<img src="assets/stack/javascript.svg" width="78" alt="JavaScript" title="JavaScript"/>
+<img src="assets/stack/csharp.svg" width="78" alt="C#" title="C#"/>
+<img src="assets/stack/cpp.svg" width="78" alt="C++" title="C++"/>
+<img src="assets/stack/php.svg" width="78" alt="PHP" title="PHP"/>
+<img src="assets/stack/solidity.svg" width="78" alt="Solidity" title="Solidity"/>
+<img src="assets/stack/html.svg" width="78" alt="HTML5" title="HTML5"/>
+<img src="assets/stack/css.svg" width="78" alt="CSS" title="CSS"/>
+<img src="assets/stack/bash.svg" width="78" alt="Bash" title="Bash"/>
+
+<br/>
+
+### 「 🎨 Frontend, 3D & Maps 」
+
+<img src="assets/stack/react.svg" width="78" alt="React" title="React"/>
+<img src="assets/stack/vite.svg" width="78" alt="Vite" title="Vite"/>
+<img src="assets/stack/threejs.svg" width="78" alt="Three.js" title="Three.js"/>
+<img src="assets/stack/tailwind.svg" width="78" alt="Tailwind" title="Tailwind"/>
+<img src="assets/stack/reactrouter.svg" width="78" alt="React Router" title="React Router"/>
+<img src="assets/stack/cesium.svg" width="78" alt="CesiumJS" title="CesiumJS"/>
+<img src="assets/stack/leaflet.svg" width="78" alt="Leaflet" title="Leaflet"/>
+<img src="assets/stack/mediapipe.svg" width="78" alt="MediaPipe" title="MediaPipe"/>
+<img src="assets/stack/pwa.svg" width="78" alt="PWA" title="PWA"/>
+
+<br/>
+
+### 「 ⚙️ Backend & APIs 」
+
+<img src="assets/stack/nodejs.svg" width="78" alt="Node.js" title="Node.js"/>
+<img src="assets/stack/express.svg" width="78" alt="Express" title="Express"/>
+<img src="assets/stack/aspnetcore.svg" width="78" alt="ASP.NET Core" title="ASP.NET Core"/>
+<img src="assets/stack/fastapi.svg" width="78" alt="FastAPI" title="FastAPI"/>
+<img src="assets/stack/laravel.svg" width="78" alt="Laravel" title="Laravel"/>
+<img src="assets/stack/efcore.svg" width="78" alt="EF Core" title="EF Core"/>
+<br/>
+<img src="assets/stack/dapper.svg" width="78" alt="Dapper" title="Dapper"/>
+<img src="assets/stack/pydantic.svg" width="78" alt="Pydantic" title="Pydantic"/>
+<img src="assets/stack/zod.svg" width="78" alt="Zod" title="Zod"/>
+<img src="assets/stack/jwt.svg" width="78" alt="JWT" title="JWT"/>
+<img src="assets/stack/rest-sse.svg" width="78" alt="REST + SSE" title="REST + SSE"/>
+
+<br/>
+
+### 「 🗄️ Databases & Caching 」
+
+<img src="assets/stack/mysql.svg" width="78" alt="MySQL" title="MySQL"/>
+<img src="assets/stack/postgresql.svg" width="78" alt="PostgreSQL" title="PostgreSQL"/>
+<img src="assets/stack/sqlserver.svg" width="78" alt="SQL Server" title="SQL Server"/>
+<img src="assets/stack/redis.svg" width="78" alt="Redis" title="Redis"/>
+<img src="assets/stack/prisma.svg" width="78" alt="Prisma" title="Prisma"/>
+<img src="assets/stack/sqlite.svg" width="78" alt="SQLite" title="SQLite"/>
+<img src="assets/stack/pgvector.svg" width="78" alt="pgvector" title="pgvector"/>
+<img src="assets/stack/row-locking.svg" width="78" alt="Row locking" title="Row locking"/>
+
+<br/>
+
+### 「 🤖 AI / ML & Data Science 」
+
+<img src="assets/stack/pytorch.svg" width="78" alt="PyTorch" title="PyTorch"/>
+<img src="assets/stack/sklearn.svg" width="78" alt="scikit-learn" title="scikit-learn"/>
+<img src="assets/stack/numpy.svg" width="78" alt="NumPy" title="NumPy"/>
+<img src="assets/stack/scipy.svg" width="78" alt="SciPy" title="SciPy"/>
+<img src="assets/stack/lightgbm.svg" width="78" alt="LightGBM" title="LightGBM"/>
+<img src="assets/stack/xgboost.svg" width="78" alt="XGBoost" title="XGBoost"/>
+<img src="assets/stack/yolov8.svg" width="78" alt="YOLOv8" title="YOLOv8"/>
+<img src="assets/stack/huggingface.svg" width="78" alt="Hugging Face" title="Hugging Face"/>
+<img src="assets/stack/bitsandbytes.svg" width="78" alt="bitsandbytes" title="bitsandbytes"/>
+<img src="assets/stack/gymnasium.svg" width="78" alt="Gymnasium" title="Gymnasium"/>
+
+<br/>
+
+### 「 🧠 LLMs, RAG & Agents 」
+
+<img src="assets/stack/langchain.svg" width="78" alt="LangChain" title="LangChain"/>
+<img src="assets/stack/langgraph.svg" width="78" alt="LangGraph" title="LangGraph"/>
+<img src="assets/stack/langsmith.svg" width="78" alt="LangSmith" title="LangSmith"/>
+<img src="assets/stack/ollama.svg" width="78" alt="Ollama" title="Ollama"/>
+<img src="assets/stack/openai.svg" width="78" alt="OpenAI API" title="OpenAI API"/>
+<img src="assets/stack/claude.svg" width="78" alt="Claude API" title="Claude API"/>
+<img src="assets/stack/llm-jury.svg" width="78" alt="Multi-LLM jury" title="Multi-LLM jury"/>
+
+<br/>
+
+### 「 📐 Optimization & Algorithms 」
+
+<img src="assets/stack/highs-lp.svg" width="78" alt="HiGHS LP" title="HiGHS LP"/>
+<img src="assets/stack/dijkstra.svg" width="78" alt="Dijkstra / A*" title="Dijkstra / A*"/>
+<img src="assets/stack/graph-routing.svg" width="78" alt="Graph routing" title="Graph routing"/>
+<img src="assets/stack/dqn-ppo.svg" width="78" alt="DQN / PPO" title="DQN / PPO"/>
+<img src="assets/stack/digital-twin.svg" width="78" alt="Digital twin" title="Digital twin"/>
+<img src="assets/stack/h3.svg" width="78" alt="H3 geo index" title="H3 geo index"/>
+
+<br/>
+
+### 「 ⛓️ Web3 & Smart Contracts 」
+
+<img src="assets/stack/solidity.svg" width="78" alt="Solidity" title="Solidity"/>
+<img src="assets/stack/ethereum.svg" width="78" alt="Sepolia" title="Sepolia"/>
+<img src="assets/stack/hardhat.svg" width="78" alt="Hardhat" title="Hardhat"/>
+<img src="assets/stack/ethers.svg" width="78" alt="ethers.js" title="ethers.js"/>
+<img src="assets/stack/eip712.svg" width="78" alt="EIP-712" title="EIP-712"/>
+<img src="assets/stack/siwe.svg" width="78" alt="SIWE" title="SIWE"/>
+
+<br/>
+
+### 「 🔧 DevOps, Cloud & Observability 」
+
+<img src="assets/stack/docker.svg" width="78" alt="Docker" title="Docker"/>
+<img src="assets/stack/git.svg" width="78" alt="Git" title="Git"/>
+<img src="assets/stack/github.svg" width="78" alt="GitHub" title="GitHub"/>
+<img src="assets/stack/githubactions.svg" width="78" alt="Actions" title="Actions"/>
+<img src="assets/stack/linux.svg" width="78" alt="Linux" title="Linux"/>
+<img src="assets/stack/nginx.svg" width="78" alt="Nginx" title="Nginx"/>
+<img src="assets/stack/postman.svg" width="78" alt="Postman" title="Postman"/>
+<img src="assets/stack/vercel.svg" width="78" alt="Vercel" title="Vercel"/>
+<br/>
+<img src="assets/stack/render.svg" width="78" alt="Render" title="Render"/>
+<img src="assets/stack/prometheus.svg" width="78" alt="Prometheus" title="Prometheus"/>
+<img src="assets/stack/grafana.svg" width="78" alt="Grafana" title="Grafana"/>
+<img src="assets/stack/k6.svg" width="78" alt="k6" title="k6"/>
+<img src="assets/stack/xunit.svg" width="78" alt="xUnit" title="xUnit"/>
+<img src="assets/stack/vitest.svg" width="78" alt="Vitest" title="Vitest"/>
+<img src="assets/stack/playwright.svg" width="78" alt="Playwright" title="Playwright"/>
+
+<br/>
+
+<!-- ═══════════════════════ AT A GLANCE ═══════════════════════ -->
+### 「 🎯 All Technologies at a Glance 」
+
+<img src="https://skillicons.dev/icons?i=py,ts,js,cs,cpp,php,solidity,react,vite,threejs,tailwind,nodejs,express,dotnet,fastapi,laravel,mysql,postgres,redis,prisma,sqlite,pytorch,sklearn,docker,git,github,githubactions,linux,nginx,postman,vercel,prometheus,grafana&amp;theme=dark&amp;perline=12" alt="All technologies"/>
+
+<br/><br/>
+
+<!-- ═══════════════════════ CORE COMPETENCIES ═══════════════════════ -->
+### 「 ⚡ Core Competencies — where I used them 」
+
+| 🏷️ Area | 🛠️ What I do | 📍 Shipped in |
+| :-- | :-- | :-- |
+| **Routing & graphs** | Multi-modal Dijkstra / A* with mode-switch penalties | EZZ GO (Goli Transit) |
+| **Optimization** | Exact LP schedules with SciPy HiGHS, deterministic guardrails | GridWise, FuelGuard |
+| **Concurrency & data integrity** | `UPDLOCK, ROWLOCK`, triggers, idempotent writes | MELA, FuelGuard |
+| **AI agents & LLMs** | LangGraph multi-agent copilots, multi-LLM juries, tool-calling agents | EarthPulse 3D, AcadIQ, RELAY |
+| **Machine learning** | RF / GRU / Isolation Forest, LightGBM forecasts, DQN / PPO | EarthPulse 3D, FuelGuard |
+| **Computer vision** | Fine-tuned YOLOv8n, MediaPipe hand tracking | FridgeMama, EarthPulse 3D |
+| **Earth observation** | NASA FIRMS MODIS ↔ VIIRS harmonization, NASA POWER climate data | EarthPulse 3D, AgroOrbit |
+| **Web3** | Solidity contract with EIP-712 signatures and bounded grants | RELAY (AgentWallet) |
+| **Research** | LLM quantization (FP16 / INT8 / NF4) across 5 languages | ICCIT 2026 submission |
+
+</div>
+
+<br/>
 
 <div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&amp;color=B91C1C&amp;height=2&amp;section=header" alt="" width="100%"/></div>
 
