@@ -1,18 +1,38 @@
-<!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
+<!-- TANMOY CHOWDHURY TURJO · GitHub profile README -->
+<!-- Visual direction: obsidian / crimson / ivory — matches turjo-portfolio.onrender.com -->
+
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="Tanmoy Chowdhury Turjo — Full-stack &amp; AI Systems Engineer" />
+<a href="https://turjo-portfolio.onrender.com"><img src="./assets/turjo-motion-header.svg" alt="TANMOY CHOWDHURY TURJO — Full-stack and AI Systems Engineer; animated obsidian and crimson banner" width="100%"/></a>
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&amp;color=7F1D1D&amp;height=40&amp;section=header&amp;text=%E2%97%89%20LIVE%20PROFILE%20PULSE&amp;fontSize=17&amp;fontColor=ECEBE9&amp;animation=fadeIn" alt="Live profile pulse" width="320"/>
 
 <p>
-  <a href="https://turjo-portfolio.onrender.com"><img src="https://img.shields.io/badge/Portfolio-turjo--portfolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="mailto:turjo5892@gmail.com"><img src="https://img.shields.io/badge/Email-turjo5892@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://www.linkedin.com/in/tanmoy-chowdhury-turjo-62386644a/"><img src="https://img.shields.io/badge/LinkedIn-Tanmoy_Chowdhury_Turjo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <img src="https://komarev.com/ghpvc/?username=Turjo101365&style=for-the-badge&color=1e3a8a&label=Profile+Views" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=Turjo101365&amp;label=PROFILE%20VIEWS&amp;color=B91C1C&amp;style=for-the-badge&amp;labelColor=131211" alt="Profile views"/>
+  <img src="https://img.shields.io/github/followers/Turjo101365?label=FOLLOWERS&amp;style=for-the-badge&amp;color=F87171&amp;labelColor=131211&amp;logo=github&amp;logoColor=ECEBE9" alt="GitHub followers"/>
 </p>
+
+<p>
+  <img src="https://img.shields.io/badge/%F0%9F%93%8D%20LOCATION-DHAKA%2C%20BANGLADESH-F87171?style=flat-square&amp;labelColor=131211" alt="Location: Dhaka, Bangladesh"/>
+  <img src="https://img.shields.io/badge/%F0%9F%8E%93%20STUDY-4TH--YEAR%20CSE%20%C2%B7%20AUST-B91C1C?style=flat-square&amp;labelColor=131211" alt="4th-year CSE at AUST"/>
+  <img src="https://img.shields.io/badge/%E2%9C%A6%20FOCUS-FULL%20STACK%20%2B%20AI%20SYSTEMS-F87171?style=flat-square&amp;labelColor=131211" alt="Focus: full stack and AI systems"/>
+</p>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=20&amp;duration=3000&amp;pause=1000&amp;color=F87171&amp;center=true&amp;vCenter=true&amp;repeat=true&amp;width=900&amp;height=48&amp;lines=console.log%28%22Hello%2C%20World%21%20%F0%9F%91%8B%22%29;const%20focus%20%3D%20%22systems%20where%20precision%20matters%22%3B;git%20commit%20-m%20%22hackathon%20prototype%20%E2%86%92%20deployed%22;Always%20building%20the%20next%20thing." alt="Animated code-style introduction" width="96%"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Inter&amp;weight=600&amp;size=16&amp;duration=3000&amp;pause=1000&amp;color=ECEBE9&amp;center=true&amp;vCenter=true&amp;repeat=true&amp;width=920&amp;height=48&amp;lines=Routing%20engines%20%C2%B7%20Graph%20algorithms%20%C2%B7%20A%2A;Linear%20programming%20%C2%B7%20HiGHS%20%C2%B7%20Optimization;High-concurrency%20databases%20%C2%B7%20Row-level%20locking;Multi-LLM%20evaluation%20%C2%B7%20RAG%20%C2%B7%20Agents;NASA%20Space%20Apps%202026%20Finalist%20%F0%9F%9B%B0%EF%B8%8F" alt="Animated rotating focus areas" width="96%"/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&amp;color=B91C1C&amp;height=2&amp;section=header" alt="" width="100%"/>
+
+<a href="https://turjo-portfolio.onrender.com"><img src="https://img.shields.io/badge/%E2%86%97_EXPLORE_MY_PORTFOLIO-B91C1C?style=for-the-badge&amp;labelColor=131211&amp;logo=googlechrome&amp;logoColor=ECEBE9" alt="Explore my portfolio"/></a>
+<a href="https://www.linkedin.com/in/tanmoy-chowdhury-turjo-62386644a/"><img src="https://img.shields.io/badge/LINKEDIN-B91C1C?style=for-the-badge&amp;labelColor=131211&amp;logo=linkedin&amp;logoColor=ECEBE9" alt="Connect on LinkedIn"/></a>
+<a href="mailto:turjo5892@gmail.com"><img src="https://img.shields.io/badge/EMAIL-B91C1C?style=for-the-badge&amp;labelColor=131211&amp;logo=gmail&amp;logoColor=ECEBE9" alt="Email"/></a>
 
 </div>
 
-## 👋 About Me
+### 👨‍💻 About me
 
 ```yaml
 name:      Tanmoy Chowdhury Turjo
@@ -20,242 +40,322 @@ role:      Full-stack & AI Systems Engineer
 education: 4th-year CSE Undergraduate Student @ AUST, Dhaka
 focus:     [precision, concurrency, real-world constraints]
 building:  [routing engines, LP optimization, transactional DBs, multi-LLM evaluation]
-latest:    "RELAY — AI agent wallet @ 2026 Shenzhen International FinTechathon"
+latest:    "EarthPulse 3D — NASA Space Apps Challenge 2026 finalist"
 motto:     "Most of what's here started at a hackathon and ended up deployed."
 ```
 
----
-
-## 📊 GitHub Activity
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Turjo101365&theme=midnight_purple" height="165" alt="GitHub Stats" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Turjo101365&theme=midnight_purple" height="165" alt="Top Languages" />
-  <br/>
-  <img src="https://streak-stats.demolab.com?user=Turjo101365&hide_border=true&background=000000&stroke=2D1B4E&ring=A855F7&fire=A855F7&currStreakNum=FFFFFF&sideNums=C084FC&currStreakLabel=C084FC&sideLabels=A1A1AA&dates=71717A" height="165" alt="GitHub Streak" />
-</div>
-
----
-
-## 🛠️ Tech Stack
-
 <div align="center">
 
-**Languages**<br/>
-<img src="https://skillicons.dev/icons?i=py,ts,js,cs,cpp,php&theme=dark" alt="Languages" />
+<p>
+  <img src="https://img.shields.io/badge/Featured_Projects-10-B91C1C?style=for-the-badge&amp;labelColor=131211" alt="10 featured projects"/>
+  <img src="https://img.shields.io/badge/Hackathons-6-F87171?style=for-the-badge&amp;labelColor=131211" alt="6 hackathons"/>
+  <img src="https://img.shields.io/badge/Research_Works-2-ECEBE9?style=for-the-badge&amp;labelColor=131211" alt="2 research works"/>
+</p>
 
-**Backend & Architecture**<br/>
-<img src="https://skillicons.dev/icons?i=nodejs,express,dotnet,fastapi,laravel&theme=dark" alt="Backend" />
-
-**Frontend & 3D**<br/>
-<img src="https://skillicons.dev/icons?i=react,vite,threejs,tailwind&theme=dark" alt="Frontend" />
-
-**Databases & Caching**<br/>
-<img src="https://skillicons.dev/icons?i=mysql,postgres,redis,prisma&theme=dark" alt="Databases" />
-<img src="https://img.shields.io/badge/SQL_Server-CC292B?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" height="48" alt="SQL Server" />
-
-**Tools & DevOps**<br/>
-<img src="https://skillicons.dev/icons?i=docker,git,githubactions,linux,postman&theme=dark" alt="DevOps" />
-
-**AI / ML & Optimization**<br/>
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
-<img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
-<img src="https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=google&logoColor=white" alt="MediaPipe" />
-<img src="https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white" alt="SciPy" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
-<img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" />
+<img src="https://capsule-render.vercel.app/api?type=rect&amp;color=B91C1C&amp;height=2&amp;section=header" alt="" width="100%"/>
 
 </div>
 
----
+## ⚡ Tech Stack & Expertise
 
-## 🏆 Hackathons & Recognition
+<div align="center">
 
-> [!IMPORTANT]
-> 🌏 **International — 2026 Shenzhen International FinTechathon** · Topic F: *Agent Wallet*
-> Built **[RELAY (AgentWallet)](https://github.com/Turjo101365/AgentWallet)** — an AI treasury agent that plans and pays only inside owner-signed limits enforced by a smart contract on Ethereum Sepolia.
-> [Live evidence ↗](https://agentwallet-judge.vercel.app/evidence) · 26/26 public security checks · 390 tests passed
+### 「 💻 Languages 」
+<img src="https://skillicons.dev/icons?i=py,ts,js,cs,cpp,php,solidity&amp;theme=dark" alt="Languages"/>
 
-| | Event | Project | Achievement |
-|:-:|---|---|---|
-| 🌏 | **2026 Shenzhen International FinTechathon** — Topic F: Agent Wallet | **RELAY (AgentWallet)** — AI Treasury Agent on Ethereum | International Entry |
-| 🛰️ | **NASA Space Apps Challenge 2026** — Harmonization of MODIS and VIIRS Hot Spots | **EarthPulse 3D** — Wildfire Hotspot Intelligence | **Finalist** |
-| 🌱 | Aethermind 2026 — BRAC University | **AgroOrbit** — Crop-Rotation Planner | Team Lead · Team Last Call |
-| 🥇 | BUP CSE Fest 2026 Software & AI Hackathon | **GridWise** — Campus Microgrid Optimization | Finalist |
-| 🥇 | BUP CSE Fest 2026 Software & AI Hackathon | **FuelGuard** — Fuel Supply Simulator | Finalist · Top 20 / 600 |
-| 🚀 | AUST CSE Carnival AI Build Hackathon | **AcadIQ** — Multi-LLM Jury & Local RAG Moderation | Finalist / Lead AI |
+### 「 ⚙️ Backend & Architecture 」
+<img src="https://skillicons.dev/icons?i=nodejs,express,dotnet,fastapi,laravel&amp;theme=dark" alt="Backend"/>
 
----
+### 「 🎨 Frontend & 3D 」
+<img src="https://skillicons.dev/icons?i=react,vite,threejs,tailwind&amp;theme=dark" alt="Frontend"/>
+
+### 「 🗄️ Databases & Caching 」
+<img src="https://skillicons.dev/icons?i=mysql,postgres,redis,prisma&amp;theme=dark" alt="Databases"/>
+<br/>
+<img src="https://img.shields.io/badge/SQL_SERVER-B91C1C?style=for-the-badge&amp;logo=microsoftsqlserver&amp;logoColor=ECEBE9&amp;labelColor=131211" alt="SQL Server"/>
+
+### 「 🔧 DevOps & Tools 」
+<img src="https://skillicons.dev/icons?i=docker,git,githubactions,linux,postman&amp;theme=dark" alt="DevOps"/>
+
+### 「 🤖 AI / ML & Optimization 」
+<img src="https://skillicons.dev/icons?i=pytorch,sklearn&amp;theme=dark" alt="PyTorch and scikit-learn"/>
+<br/>
+<img src="https://img.shields.io/badge/LANGCHAIN-131211?style=for-the-badge&amp;logo=langchain&amp;logoColor=ECEBE9" alt="LangChain"/>
+<img src="https://img.shields.io/badge/LANGGRAPH-131211?style=for-the-badge&amp;logo=langgraph&amp;logoColor=ECEBE9" alt="LangGraph"/>
+<img src="https://img.shields.io/badge/OLLAMA-131211?style=for-the-badge&amp;logo=ollama&amp;logoColor=ECEBE9" alt="Ollama"/>
+<img src="https://img.shields.io/badge/YOLO-131211?style=for-the-badge&amp;logo=ultralytics&amp;logoColor=ECEBE9" alt="YOLO"/>
+<img src="https://img.shields.io/badge/SCIPY-131211?style=for-the-badge&amp;logo=scipy&amp;logoColor=ECEBE9" alt="SciPy"/>
+<img src="https://img.shields.io/badge/HUGGING_FACE-131211?style=for-the-badge&amp;logo=huggingface&amp;logoColor=ECEBE9" alt="Hugging Face"/>
+
+</div>
+
+<br/>
+
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&amp;color=B91C1C&amp;height=2&amp;section=header" alt="" width="100%"/></div>
 
 ## 🚀 Featured Projects
 
-<table>
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;duration=3000&amp;pause=1000&amp;color=EF4444&amp;center=true&amp;vCenter=true&amp;repeat=true&amp;width=760&amp;height=48&amp;lines=%F0%9F%8E%AF%20Systems%20I%20engineered%20and%20shipped;%E2%9A%A1%20From%20hackathon%20prototype%20to%20deployed;%F0%9F%9B%B0%EF%B8%8F%20Routing%20%C2%B7%20Optimization%20%C2%B7%20Agents%20%C2%B7%20Earth%20data" alt="Animated featured-projects introduction"/>
+
+</div>
+
+<br/>
+
+<table align="center" border="0" cellpadding="18" cellspacing="0">
 <tr>
 <td width="50%" valign="top">
-
-### 🚦 Goli Transit (EZZ GO)
-[![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github)](https://github.com/Turjo101365/Goli-Transit)
-[![Live](https://img.shields.io/badge/Live-Demo-22c55e?style=flat-square&logo=vercel&logoColor=white)](https://frontend-nine-ashen-17.vercel.app)
-
-Multi-modal urban routing for Dhaka — narrow alleyways (*golis*), Metro Rail (MRT-6) and arterial roads.
-
-- 🧭 Dijkstra / A* across car, bus, CNG, rickshaw & walking with mode-switch penalties
-- 💸 Dynamic fare estimation & real-time disruption rerouting
-- 🌆 3D transit corridor simulations
-
-<sub>`Node.js` `Express` `React` `Three.js` `Leaflet` `MySQL` `Redis` `Zod`</sub>
-
+  <div align="center">
+    <img src="https://img.shields.io/badge/01_%2F_ROUTING_ENGINE-7F1D1D?style=for-the-badge&amp;labelColor=131211" alt="01 / ROUTING ENGINE"/>
+    <br/><br/>
+    <a href="https://frontend-nine-ashen-17.vercel.app"><img src="./assets/projects/goli-transit.webp" alt="EZZ GO (Goli Transit) screenshot" width="100%"/></a>
+    <br/><br/>
+    <img src="https://skillicons.dev/icons?i=nodejs,express,react,threejs,mysql,redis&amp;theme=dark" alt="EZZ GO (Goli Transit) tech icons"/>
+  </div>
+  <blockquote><strong>EZZ GO (Goli Transit)</strong> — Multi-modal routing for Dhaka — narrow alleyways (<i>golis</i>), MRT-6 and arterial roads.</blockquote>
+  <table>
+      <tr><td>✦</td><td>Dijkstra / A* across car, bus, CNG, rickshaw &amp; walking</td></tr>
+      <tr><td>✦</td><td>Mode-switch penalties and live disruption rerouting</td></tr>
+      <tr><td>✦</td><td>Dynamic fares and 3D transit-corridor simulation</td></tr>
+  </table>
+  <sub>Node.js · Express · React · Three.js · Leaflet · MySQL · Redis</sub>
+  <br/><br/>
+  <div align="center">
+    <a href="https://frontend-nine-ashen-17.vercel.app"><img src="https://img.shields.io/badge/LIVE_DEMO-B91C1C?style=for-the-badge&amp;labelColor=131211&amp;logo=googlechrome&amp;logoColor=ECEBE9" alt="Open EZZ GO (Goli Transit) live"/></a>
+    <a href="https://github.com/Turjo101365/Goli-Transit"><img src="https://img.shields.io/badge/SOURCE-3A3734?style=for-the-badge&amp;labelColor=131211&amp;logo=github&amp;logoColor=ECEBE9" alt="EZZ GO (Goli Transit) repository"/></a>
+  </div>
 </td>
 <td width="50%" valign="top">
-
-### ⛽ FuelGuard
-[![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github)](https://github.com/fairuz-anadi/bup_hampton)
-[![Live](https://img.shields.io/badge/Live-Demo-22c55e?style=flat-square&logo=render&logoColor=white)](https://fuelguard-mission-control.onrender.com)
-![Hackathon](https://img.shields.io/badge/🏆-Top_20_/_600-f59e0b?style=flat-square)
-
-Resilient decision-support system for fuel supply operations, built for the BUP CSE Fest 2026 finals (runs only against the organizer's simulator).
-
-- 🛡️ Retries, circuit breaker & last-good snapshot — 0 operator errors in 7,913 requests at 25% simulator faults
-- 🧠 Detect → LightGBM forecast → LP / greedy → digital twin, with a safety-first RL candidate generator
-- ✅ Human-in-the-loop approvals, LangGraph copilot + RAG, Prometheus / Grafana / k6
-
-<sub>`Python` `FastAPI` `React` `TypeScript` `PostgreSQL` `LangGraph` `LightGBM` `Docker`</sub>
-
+  <div align="center">
+    <img src="https://img.shields.io/badge/02_%2F_DECISION_SUPPORT-7F1D1D?style=for-the-badge&amp;labelColor=131211" alt="02 / DECISION SUPPORT"/>
+    <br/><br/>
+    <a href="https://fuelguard-mission-control.onrender.com"><img src="./assets/projects/fuelguard.webp" alt="FuelGuard screenshot" width="100%"/></a>
+    <br/><br/>
+    <img src="https://skillicons.dev/icons?i=py,fastapi,react,ts,postgres,docker&amp;theme=dark" alt="FuelGuard tech icons"/>
+  </div>
+  <p align="center"><sub><b>🏆 Finalist · Top 20 / 600 — BUP CSE Fest 2026</b></sub></p>
+  <blockquote><strong>FuelGuard</strong> — Resilient decision-support for fuel supply operations, built for the BUP CSE Fest 2026 finals.</blockquote>
+  <table>
+      <tr><td>✦</td><td>0 operator errors in 7,913 requests at 25 % simulator faults</td></tr>
+      <tr><td>✦</td><td>LightGBM forecast → LP / greedy → digital twin, safety-first RL</td></tr>
+      <tr><td>✦</td><td>Human-in-the-loop approvals, LangGraph copilot + RAG</td></tr>
+  </table>
+  <sub>Python · FastAPI · React · PostgreSQL · LangGraph · Prometheus · k6</sub>
+  <br/><br/>
+  <div align="center">
+    <a href="https://fuelguard-mission-control.onrender.com"><img src="https://img.shields.io/badge/LIVE_DEMO-B91C1C?style=for-the-badge&amp;labelColor=131211&amp;logo=googlechrome&amp;logoColor=ECEBE9" alt="Open FuelGuard live"/></a>
+    <a href="https://github.com/fairuz-anadi/bup_hampton"><img src="https://img.shields.io/badge/SOURCE-3A3734?style=for-the-badge&amp;labelColor=131211&amp;logo=github&amp;logoColor=ECEBE9" alt="FuelGuard repository"/></a>
+  </div>
 </td>
 </tr>
+<tr><td colspan="2"><img src="https://capsule-render.vercel.app/api?type=rect&amp;color=B91C1C&amp;height=2&amp;section=header" alt="" width="100%"/></td></tr>
 <tr>
 <td width="50%" valign="top">
-
-### 💳 RELAY (AgentWallet)
-[![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github)](https://github.com/Turjo101365/AgentWallet)
-[![Live](https://img.shields.io/badge/Live-Evidence-22c55e?style=flat-square&logo=vercel&logoColor=white)](https://agentwallet-judge.vercel.app/evidence)
-![FinTechathon](https://img.shields.io/badge/Shenzhen_FinTechathon_2026-Topic_F-0ea5e9?style=flat-square)
-
-AI treasury agent that can plan and pay — only inside limits the owner signed and a smart contract enforces (Ethereum Sepolia testnet).
-
-- 🤖 17 typed agent tools; amounts & allow/deny decided by a 14-check deterministic risk engine
-- ✍️ Owner approves via EIP-712 signature or a bounded grant; `AgentWallet.sol` re-verifies on-chain
-- 🔍 26/26 public security checks incl. 6 refused attacks · 390 tests passed
-
-<sub>`Solidity` `Hardhat` `EIP-712` `Node.js` `Express` `React` `PostgreSQL` `LLM tools`</sub>
-
+  <div align="center">
+    <img src="https://img.shields.io/badge/03_%2F_AGENT_WALLET-7F1D1D?style=for-the-badge&amp;labelColor=131211" alt="03 / AGENT WALLET"/>
+    <br/><br/>
+    <a href="https://agentwallet-judge.vercel.app/evidence"><img src="./assets/projects/agentwallet.webp" alt="RELAY (AgentWallet) screenshot" width="100%"/></a>
+    <br/><br/>
+    <img src="https://skillicons.dev/icons?i=solidity,nodejs,express,react,postgres&amp;theme=dark" alt="RELAY (AgentWallet) tech icons"/>
+  </div>
+  <p align="center"><sub><b>🌏 2026 Shenzhen International FinTechathon · Topic F</b></sub></p>
+  <blockquote><strong>RELAY (AgentWallet)</strong> — AI treasury agent that plans and pays — only inside limits the owner signed and a smart contract enforces.</blockquote>
+  <table>
+      <tr><td>✦</td><td>17 typed agent tools · 14-check deterministic risk engine</td></tr>
+      <tr><td>✦</td><td>EIP-712 owner signatures &amp; bounded grants on Ethereum Sepolia</td></tr>
+      <tr><td>✦</td><td>26 / 26 public security checks · 390 tests passed</td></tr>
+  </table>
+  <sub>Solidity · Hardhat · EIP-712 · Node.js · React · PostgreSQL</sub>
+  <br/><br/>
+  <div align="center">
+    <a href="https://agentwallet-judge.vercel.app/evidence"><img src="https://img.shields.io/badge/LIVE_DEMO-B91C1C?style=for-the-badge&amp;labelColor=131211&amp;logo=googlechrome&amp;logoColor=ECEBE9" alt="Open RELAY (AgentWallet) live"/></a>
+    <a href="https://github.com/Turjo101365/AgentWallet"><img src="https://img.shields.io/badge/SOURCE-3A3734?style=for-the-badge&amp;labelColor=131211&amp;logo=github&amp;logoColor=ECEBE9" alt="RELAY (AgentWallet) repository"/></a>
+  </div>
 </td>
 <td width="50%" valign="top">
-
-### 🛰️ EarthPulse 3D
-[![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github)](https://github.com/Turjo101365/EarthPulse)
-![NASA](https://img.shields.io/badge/🏆-NASA_Space_Apps_2026_Finalist-0B3D91?style=flat-square)
-
-Harmonizes NASA **MODIS** and **VIIRS** fire hotspots into one wildfire intelligence platform on a 3D CesiumJS globe — built for the NASA Space Apps Challenge 2026.
-
-- 🔗 Footprint-aware MODIS ↔ VIIRS matcher (benchmark F1 0.997) and a harmonized burning-activity calendar
-- 🤖 Random Forest classifier, GRU 24 h forecast, Isolation Forest anomalies, DQN / PPO fire-response planning
-- 🧭 LangGraph multi-agent copilot, live FIRMS ingestion, LOD clustering & hand-gesture navigation
-
-<sub>`Python` `FastAPI` `CesiumJS` `NASA FIRMS` `scikit-learn` `PyTorch` `LangGraph` `Docker`</sub>
-
+  <div align="center">
+    <img src="https://img.shields.io/badge/04_%2F_EARTH_OBSERVATION-7F1D1D?style=for-the-badge&amp;labelColor=131211" alt="04 / EARTH OBSERVATION"/>
+    <br/><br/>
+    <a href="https://earthpulse-ae81.onrender.com"><img src="./assets/projects/earthpulse.webp" alt="EarthPulse 3D screenshot" width="100%"/></a>
+    <br/><br/>
+    <img src="https://skillicons.dev/icons?i=py,fastapi,pytorch,sklearn,docker&amp;theme=dark" alt="EarthPulse 3D tech icons"/>
+  </div>
+  <p align="center"><sub><b>🏆 Finalist — NASA Space Apps Challenge 2026</b></sub></p>
+  <blockquote><strong>EarthPulse 3D</strong> — Harmonizes NASA MODIS &amp; VIIRS fire hotspots into one wildfire intelligence platform on a 3D globe.</blockquote>
+  <table>
+      <tr><td>✦</td><td>Footprint-aware matcher · benchmark F1 0.997</td></tr>
+      <tr><td>✦</td><td>RF classifier, GRU forecast, Isolation Forest, DQN / PPO</td></tr>
+      <tr><td>✦</td><td>LangGraph multi-agent copilot on live FIRMS data</td></tr>
+  </table>
+  <sub>Python · FastAPI · CesiumJS · NASA FIRMS · PyTorch · LangGraph</sub>
+  <br/><br/>
+  <div align="center">
+    <a href="https://earthpulse-ae81.onrender.com"><img src="https://img.shields.io/badge/LIVE_DEMO-B91C1C?style=for-the-badge&amp;labelColor=131211&amp;logo=googlechrome&amp;logoColor=ECEBE9" alt="Open EarthPulse 3D live"/></a>
+    <a href="https://github.com/Turjo101365/EarthPulse"><img src="https://img.shields.io/badge/SOURCE-3A3734?style=for-the-badge&amp;labelColor=131211&amp;logo=github&amp;logoColor=ECEBE9" alt="EarthPulse 3D repository"/></a>
+  </div>
 </td>
 </tr>
+<tr><td colspan="2"><img src="https://capsule-render.vercel.app/api?type=rect&amp;color=B91C1C&amp;height=2&amp;section=header" alt="" width="100%"/></td></tr>
 <tr>
 <td width="50%" valign="top">
-
-### 🌾 AgroOrbit
-[![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github)](https://github.com/Turjo101365/AgroOrbit)
-![Aethermind](https://img.shields.io/badge/Aethermind_2026-BRAC_University-0f766e?style=flat-square)
-
-*"Test next season before you plant it."* Bilingual crop-rotation planner for Bangladeshi farmers — built by Team Last Call (team lead) for Aethermind 2026.
-
-- ⚖️ Compare rotations on 5 weighted factors: climate, water, soil, crop fit, income
-- 🌧️ Rainfall stress test (−10 % to −40 %) with an Adaptation Margin per plan
-- 🛰️ 30 years of NASA POWER climate data · Bangla / English · light & dark
-
-<sub>`React 19` `TypeScript` `Vite` `React Router` `NASA POWER`</sub>
-
+  <div align="center">
+    <img src="https://img.shields.io/badge/05_%2F_AGRITECH-7F1D1D?style=for-the-badge&amp;labelColor=131211" alt="05 / AGRITECH"/>
+    <br/><br/>
+    <a href="https://agroorbit-ljio.onrender.com"><img src="./assets/projects/agroorbit.webp" alt="AgroOrbit screenshot" width="100%"/></a>
+    <br/><br/>
+    <img src="https://skillicons.dev/icons?i=react,ts,vite&amp;theme=dark" alt="AgroOrbit tech icons"/>
+  </div>
+  <p align="center"><sub><b>🌱 Aethermind 2026 · BRAC University · Team Lead</b></sub></p>
+  <blockquote><strong>AgroOrbit</strong> — “Test next season before you plant it.” Bilingual crop-rotation planner for Bangladeshi farmers.</blockquote>
+  <table>
+      <tr><td>✦</td><td>Compare rotations on 5 weighted factors</td></tr>
+      <tr><td>✦</td><td>Rainfall stress test (−10 % to −40 %) with an Adaptation Margin</td></tr>
+      <tr><td>✦</td><td>30 years of NASA POWER climate data · Bangla / English</td></tr>
+  </table>
+  <sub>React 19 · TypeScript · Vite · React Router · NASA POWER</sub>
+  <br/><br/>
+  <div align="center">
+    <a href="https://agroorbit-ljio.onrender.com"><img src="https://img.shields.io/badge/LIVE_DEMO-B91C1C?style=for-the-badge&amp;labelColor=131211&amp;logo=googlechrome&amp;logoColor=ECEBE9" alt="Open AgroOrbit live"/></a>
+    <a href="https://github.com/Turjo101365/AgroOrbit"><img src="https://img.shields.io/badge/SOURCE-3A3734?style=for-the-badge&amp;labelColor=131211&amp;logo=github&amp;logoColor=ECEBE9" alt="AgroOrbit repository"/></a>
+  </div>
 </td>
 <td width="50%" valign="top">
-
-### ⚡ GridWise
-[![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github)](https://github.com/fairuz-anadi/gridWise)
-[![Live](https://img.shields.io/badge/Live-Demo-22c55e?style=flat-square&logo=render&logoColor=white)](https://gridwise-hampton.onrender.com)
-![Hackathon](https://img.shields.io/badge/🏆-BUP_CSE_Fest_2026-f59e0b?style=flat-square)
-
-Smart campus microgrid energy scheduler uniting NLP, safety guardrails and exact optimization.
-
-- 🗣️ LLM parses operator directives into structured overrides
-- 🛡️ Deterministic guardrails validate every override
-- 📉 24-hour cost minimization via SciPy HiGHS LP (battery + solar tariffs)
-
-<sub>`Python` `FastAPI` `SciPy` `NumPy` `Pydantic` `OpenAI/Groq` `React` `TypeScript` `Docker`</sub>
-
+  <div align="center">
+    <img src="https://img.shields.io/badge/06_%2F_OPTIMIZATION-7F1D1D?style=for-the-badge&amp;labelColor=131211" alt="06 / OPTIMIZATION"/>
+    <br/><br/>
+    <a href="https://gridwise-hampton.onrender.com"><img src="./assets/projects/gridwise.webp" alt="GridWise screenshot" width="100%"/></a>
+    <br/><br/>
+    <img src="https://skillicons.dev/icons?i=py,fastapi,react,ts,docker&amp;theme=dark" alt="GridWise tech icons"/>
+  </div>
+  <p align="center"><sub><b>🏆 Finalist — BUP CSE Fest 2026</b></sub></p>
+  <blockquote><strong>GridWise</strong> — Plain-English operator directives turned into provably optimal microgrid schedules.</blockquote>
+  <table>
+      <tr><td>✦</td><td>LLM parses directives into structured overrides</td></tr>
+      <tr><td>✦</td><td>Deterministic guardrails validate every override</td></tr>
+      <tr><td>✦</td><td>24 h cost minimization with SciPy HiGHS LP</td></tr>
+  </table>
+  <sub>Python · FastAPI · SciPy · NumPy · Pydantic · React · Docker</sub>
+  <br/><br/>
+  <div align="center">
+    <a href="https://gridwise-hampton.onrender.com"><img src="https://img.shields.io/badge/LIVE_DEMO-B91C1C?style=for-the-badge&amp;labelColor=131211&amp;logo=googlechrome&amp;logoColor=ECEBE9" alt="Open GridWise live"/></a>
+    <a href="https://github.com/fairuz-anadi/gridWise"><img src="https://img.shields.io/badge/SOURCE-3A3734?style=for-the-badge&amp;labelColor=131211&amp;logo=github&amp;logoColor=ECEBE9" alt="GridWise repository"/></a>
+  </div>
 </td>
 </tr>
+<tr><td colspan="2"><img src="https://capsule-render.vercel.app/api?type=rect&amp;color=B91C1C&amp;height=2&amp;section=header" alt="" width="100%"/></td></tr>
 <tr>
 <td width="50%" valign="top">
-
-### 🎓 AcadIQ
-[![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github)](https://github.com/Turjo101365/AcadIQ)
-[![Live](https://img.shields.io/badge/Live-Demo-22c55e?style=flat-square&logo=render&logoColor=white)](https://acadiq-platform.onrender.com)
-![Hackathon](https://img.shields.io/badge/🏆-AUST_CSE_Carnival-f59e0b?style=flat-square)
-
-AI-powered academic decision-support & question moderation platform.
-
-- 📚 Syllabus coverage audits & Bloom's taxonomy balancing
-- 🔁 Historical exam redundancy detection
-- 🧑‍⚖️ Multi-LLM Jury (Qwen2.5 · Phi3.5 · Mistral) flags scoring discrepancies
-- 🔒 Zero-cloud local PDF RAG via Ollama
-
-<sub>`TypeScript` `Node.js` `Express` `React` `Prisma` `MySQL` `Ollama` `Docker Compose`</sub>
-
+  <div align="center">
+    <img src="https://img.shields.io/badge/07_%2F_ACADEMIC_AI-7F1D1D?style=for-the-badge&amp;labelColor=131211" alt="07 / ACADEMIC AI"/>
+    <br/><br/>
+    <a href="https://acadiq-platform.onrender.com"><img src="./assets/projects/acadiq.webp" alt="AcadIQ screenshot" width="100%"/></a>
+    <br/><br/>
+    <img src="https://skillicons.dev/icons?i=ts,nodejs,express,react,prisma,mysql&amp;theme=dark" alt="AcadIQ tech icons"/>
+  </div>
+  <p align="center"><sub><b>🚀 Finalist / Lead AI — AUST CSE Carnival</b></sub></p>
+  <blockquote><strong>AcadIQ</strong> — Academic decision-support and exam-question moderation platform.</blockquote>
+  <table>
+      <tr><td>✦</td><td>Syllabus coverage audits &amp; Bloom’s taxonomy balancing</td></tr>
+      <tr><td>✦</td><td>Multi-LLM Jury (Qwen2.5 · Phi3.5 · Mistral)</td></tr>
+      <tr><td>✦</td><td>Zero-cloud local PDF RAG via Ollama</td></tr>
+  </table>
+  <sub>TypeScript · Node.js · React · Prisma · MySQL · Ollama</sub>
+  <br/><br/>
+  <div align="center">
+    <a href="https://acadiq-platform.onrender.com"><img src="https://img.shields.io/badge/LIVE_DEMO-B91C1C?style=for-the-badge&amp;labelColor=131211&amp;logo=googlechrome&amp;logoColor=ECEBE9" alt="Open AcadIQ live"/></a>
+    <a href="https://github.com/Turjo101365/AcadIQ"><img src="https://img.shields.io/badge/SOURCE-3A3734?style=for-the-badge&amp;labelColor=131211&amp;logo=github&amp;logoColor=ECEBE9" alt="AcadIQ repository"/></a>
+  </div>
 </td>
 <td width="50%" valign="top">
-
-### 🎪 MELA
-[![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github)](https://github.com/Turjo101365/MELA)
-[![Live](https://img.shields.io/badge/Live-Demo-22c55e?style=flat-square&logo=dotnet&logoColor=white)](https://mela.runasp.net)
-
-High-concurrency digital fair & stall leasing platform that eliminates double-booking under surge load.
-
-- 🔐 Atomic reservations with SQL Server `UPDLOCK, ROWLOCK`
-- ⚙️ Dual-ORM: Dapper stored procedures + EF Core relations
-- 🚧 Capacity safety triggers & automated xUnit CI/CD
-
-<sub>`C#` `.NET 8` `ASP.NET Core MVC` `SQL Server 2022` `Dapper` `EF Core` `Tailwind` `Docker`</sub>
-
+  <div align="center">
+    <img src="https://img.shields.io/badge/08_%2F_CONCURRENCY-7F1D1D?style=for-the-badge&amp;labelColor=131211" alt="08 / CONCURRENCY"/>
+    <br/><br/>
+    <a href="https://mela.runasp.net"><img src="./assets/projects/mela.webp" alt="MELA screenshot" width="100%"/></a>
+    <br/><br/>
+    <img src="https://skillicons.dev/icons?i=cs,dotnet,tailwind,docker&amp;theme=dark" alt="MELA tech icons"/>
+  </div>
+  <blockquote><strong>MELA</strong> — High-concurrency fair &amp; stall-leasing platform that eliminates double-booking under surge load.</blockquote>
+  <table>
+      <tr><td>✦</td><td>Atomic reservations with <code>UPDLOCK, ROWLOCK</code></td></tr>
+      <tr><td>✦</td><td>Dual-ORM: Dapper stored procedures + EF Core</td></tr>
+      <tr><td>✦</td><td>Capacity triggers and xUnit CI/CD</td></tr>
+  </table>
+  <sub>C# · .NET 8 · ASP.NET Core · SQL Server · Dapper · EF Core</sub>
+  <br/><br/>
+  <div align="center">
+    <a href="https://mela.runasp.net"><img src="https://img.shields.io/badge/LIVE_DEMO-B91C1C?style=for-the-badge&amp;labelColor=131211&amp;logo=googlechrome&amp;logoColor=ECEBE9" alt="Open MELA live"/></a>
+    <a href="https://github.com/Turjo101365/MELA"><img src="https://img.shields.io/badge/SOURCE-3A3734?style=for-the-badge&amp;labelColor=131211&amp;logo=github&amp;logoColor=ECEBE9" alt="MELA repository"/></a>
+  </div>
 </td>
 </tr>
+<tr><td colspan="2"><img src="https://capsule-render.vercel.app/api?type=rect&amp;color=B91C1C&amp;height=2&amp;section=header" alt="" width="100%"/></td></tr>
 <tr>
 <td width="50%" valign="top">
-
-### 🍳 FridgeMama (Leftover Chef)
-[![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github)](https://github.com/Turjo101365/leftover-chef)
-[![Live](https://img.shields.io/badge/Live-Demo-22c55e?style=flat-square&logo=vercel&logoColor=white)](https://fridgemama.vercel.app)
-
-*"What can I cook right now with what's in my fridge?"*
-
-- 👁️ Fine-tuned YOLO model for ingredient detection
-- ⏳ Automated shelf-life prediction
-- 🥘 Overlap ranking engine matches recipes to on-hand ingredients
-
-<sub>`Python` `YOLO` `FastAPI` `React` `Tailwind` `Adminer`</sub>
-
+  <div align="center">
+    <img src="https://img.shields.io/badge/09_%2F_VISION_AI-7F1D1D?style=for-the-badge&amp;labelColor=131211" alt="09 / VISION AI"/>
+    <br/><br/>
+    <a href="https://fridgemama.vercel.app"><img src="./assets/projects/fridgemama.webp" alt="FridgeMama (Leftover Chef) screenshot" width="100%"/></a>
+    <br/><br/>
+    <img src="https://skillicons.dev/icons?i=py,fastapi,laravel,react,tailwind&amp;theme=dark" alt="FridgeMama (Leftover Chef) tech icons"/>
+  </div>
+  <blockquote><strong>FridgeMama (Leftover Chef)</strong> — “What can I cook right now with what’s in my fridge?”</blockquote>
+  <table>
+      <tr><td>✦</td><td>Fine-tuned YOLOv8n ingredient detection (30 classes)</td></tr>
+      <tr><td>✦</td><td>Shelf-life tracking and freshness tiers</td></tr>
+      <tr><td>✦</td><td>Recipes ranked by match and urgency, fully offline</td></tr>
+  </table>
+  <sub>YOLOv8 · FastAPI · Laravel · React · Tailwind</sub>
+  <br/><br/>
+  <div align="center">
+    <a href="https://fridgemama.vercel.app"><img src="https://img.shields.io/badge/LIVE_DEMO-B91C1C?style=for-the-badge&amp;labelColor=131211&amp;logo=googlechrome&amp;logoColor=ECEBE9" alt="Open FridgeMama (Leftover Chef) live"/></a>
+    <a href="https://github.com/Turjo101365/leftover-chef"><img src="https://img.shields.io/badge/SOURCE-3A3734?style=for-the-badge&amp;labelColor=131211&amp;logo=github&amp;logoColor=ECEBE9" alt="FridgeMama (Leftover Chef) repository"/></a>
+  </div>
 </td>
 <td width="50%" valign="top">
-
-### 🛒 ElectroMart
-[![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github)](https://github.com/Turjo101365/Electromart)
-[![Live](https://img.shields.io/badge/Live-Demo-22c55e?style=flat-square&logo=render&logoColor=white)](https://electromart700.onrender.com)
-![Team](https://img.shields.io/badge/Team-Project-64748b?style=flat-square)
-
-Bilingual (**Bangla / English**) online electronics store for Bangladesh with a real order pipeline — React storefront backed by an **Express + PostgreSQL** API: JWT + bcrypt accounts, server-side price & stock checks at checkout (stock restored on cancellation), public order tracking by code, an admin order-status flow, zone-based delivery charges, and a one-click Render blueprint for database + API + web.
-
-<sub>`React 19` `React Router 7` `Node.js` `Express` `PostgreSQL` `JWT` `bcrypt` `Render`</sub>
-
+  <div align="center">
+    <img src="https://img.shields.io/badge/10_%2F_E--COMMERCE-7F1D1D?style=for-the-badge&amp;labelColor=131211" alt="10 / E-COMMERCE"/>
+    <br/><br/>
+    <a href="https://electromart700.onrender.com"><img src="./assets/projects/electromart.webp" alt="ElectroMart screenshot" width="100%"/></a>
+    <br/><br/>
+    <img src="https://skillicons.dev/icons?i=react,nodejs,express,postgres&amp;theme=dark" alt="ElectroMart tech icons"/>
+  </div>
+  <blockquote><strong>ElectroMart</strong> — Bilingual online electronics store for Bangladesh with a real order pipeline.</blockquote>
+  <table>
+      <tr><td>✦</td><td>JWT + bcrypt accounts and order history</td></tr>
+      <tr><td>✦</td><td>Server-side price &amp; stock checks at checkout</td></tr>
+      <tr><td>✦</td><td>Public order tracking and admin status flow</td></tr>
+  </table>
+  <sub>React 19 · Node.js · Express · PostgreSQL · Render</sub>
+  <br/><br/>
+  <div align="center">
+    <a href="https://electromart700.onrender.com"><img src="https://img.shields.io/badge/LIVE_DEMO-B91C1C?style=for-the-badge&amp;labelColor=131211&amp;logo=googlechrome&amp;logoColor=ECEBE9" alt="Open ElectroMart live"/></a>
+    <a href="https://github.com/Turjo101365/Electromart"><img src="https://img.shields.io/badge/SOURCE-3A3734?style=for-the-badge&amp;labelColor=131211&amp;logo=github&amp;logoColor=ECEBE9" alt="ElectroMart repository"/></a>
+  </div>
 </td>
 </tr>
 </table>
 
----
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&amp;color=B91C1C&amp;height=2&amp;section=header" alt="" width="100%"/></div>
+
+## 🏆 Hackathons & Recognition
+
+<div align="center">
+
+| | Recognition | Event | Project |
+| :-: | :-- | :-- | :-- |
+| 🛰️ | **Finalist** | NASA Space Apps Challenge 2026 · Harmonization of MODIS and VIIRS Hot Spots | **EarthPulse 3D** |
+| 🌏 | International Entry | 2026 Shenzhen International FinTechathon · Topic F: Agent Wallet | **RELAY (AgentWallet)** |
+| 🏆 | **Finalist · Top 20 / 600** | BUP CSE Fest 2026 Software &amp; AI Hackathon | **FuelGuard** |
+| 🏆 | **Finalist** | BUP CSE Fest 2026 Software &amp; AI Hackathon | **GridWise** |
+| 🚀 | **Finalist / Lead AI** | AUST CSE Carnival AI Build Hackathon | **AcadIQ** |
+| 🌱 | Team Lead · Team Last Call | Aethermind 2026 · BRAC University | **AgroOrbit** |
+
+[**See every project on my portfolio ↗**](https://turjo-portfolio.onrender.com)
+
+</div>
+
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&amp;color=B91C1C&amp;height=2&amp;section=header" alt="" width="100%"/></div>
 
 ## 🔬 Research & Academic Work
 
@@ -268,9 +368,9 @@ Bilingual (**Bangla / English**) online electronics store for Bangladesh with a 
 
 #### 📄 [Is Quantization Language-Neutral? Tokenization Burden and Quantization Degradation in Open-Weight LLMs](https://github.com/fairuz-anadi/quantization)
 
-![Status](https://img.shields.io/badge/Status-Submitted-3b82f6?style=flat-square)
-![Venue](https://img.shields.io/badge/ICCIT_(IEEE)-2026-00629B?style=flat-square&logo=ieee&logoColor=white)
-[![Code](https://img.shields.io/badge/Code_&_Data-181717?style=flat-square&logo=github)](https://github.com/fairuz-anadi/quantization)
+<img src="https://img.shields.io/badge/STATUS-SUBMITTED-B91C1C?style=flat-square&amp;labelColor=131211" alt="Submitted"/>
+<img src="https://img.shields.io/badge/ICCIT_(IEEE)-2026-F87171?style=flat-square&amp;logo=ieee&amp;labelColor=131211" alt="ICCIT 2026"/>
+<a href="https://github.com/fairuz-anadi/quantization"><img src="https://img.shields.io/badge/CODE_%26_DATA-3A3734?style=flat-square&amp;logo=github&amp;labelColor=131211" alt="Code and data"/></a>
 
 *Samprity Haque, Fairuz Anadi, **Tanmoy Chowdhury Turjo** · Dept. of CSE, AUST*
 
@@ -281,8 +381,6 @@ Controlled evaluation of `Qwen2.5-3B-Instruct`, `Gemma-2-2b-it` and `BLOOMZ-3b` 
 | 4-bit degradation vs. tokenization burden | **ρ = +0.814** (rank correlation) |
 | Sinhala vs. English NF4 accuracy loss | **5.0 points** more |
 
-<sub>`Python` `PyTorch` `bitsandbytes` `Hugging Face` `BELEBELE`</sub>
-
 </td>
 </tr>
 <tr>
@@ -290,31 +388,79 @@ Controlled evaluation of `Qwen2.5-3B-Instruct`, `Gemma-2-2b-it` and `BLOOMZ-3b` 
 
 #### 📋 Cross-Site Robustness of Women Safety Detection
 
-![Status](https://img.shields.io/badge/Status-Proposal-a855f7?style=flat-square)
-![Venue](https://img.shields.io/badge/Poster-SEU_REACT_2026-64748b?style=flat-square)
+<img src="https://img.shields.io/badge/STATUS-PROPOSAL-B91C1C?style=flat-square&amp;labelColor=131211" alt="Proposal"/>
+<img src="https://img.shields.io/badge/POSTER-SEU_REACT_2026-F87171?style=flat-square&amp;labelColor=131211" alt="SEU REACT 2026"/>
 
-Reframes surveillance from single-site accuracy to **cross-site transferability**. Scenes are represented through behaviour, not appearance (trajectories, pose, proxemic encirclement/isolation), with domain-invariant features learned via adversarial alignment and leave-one-domain-out evaluation.
+Reframes surveillance from single-site accuracy to **cross-site transferability** — behaviour, not appearance (trajectories, pose, proxemic cues), with adversarial domain alignment and leave-one-domain-out evaluation.
 
-🛡️ *Strict human-in-the-loop safeguards — no facial recognition, no gender classification, purely behaviour-based.*
-
-<sub>`Computer Vision` `Domain Adaptation` `Adversarial Alignment` `Proxemic Cues`</sub>
+🛡️ *Human-in-the-loop safeguards — no facial recognition, no gender classification.*
 
 </td>
 </tr>
 </table>
 
----
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&amp;color=B91C1C&amp;height=2&amp;section=header" alt="" width="100%"/></div>
 
-<!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
+## 📊 GitHub Analytics
+
 <div align="center">
 
-<a href="https://turjo-portfolio.onrender.com"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-<a href="mailto:turjo5892@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://www.linkedin.com/in/tanmoy-chowdhury-turjo-62386644a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://github.com/Turjo101365"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Turjo101365&amp;theme=github_dark" alt="GitHub statistics" width="49%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Turjo101365&amp;theme=github_dark" alt="Top languages by commit" width="49%"/>
 
-<sub>Crafted by Tanmoy Chowdhury Turjo · Powered by code and caffeine ☕</sub>
+<br/><br/>
 
-<img src="./assets/footer.svg" width="100%" alt="Footer" />
+<img src="https://streak-stats.demolab.com/?user=Turjo101365&amp;hide_border=true&amp;background=131211&amp;stroke=3A3734&amp;ring=EF4444&amp;fire=EF4444&amp;currStreakNum=ECEBE9&amp;sideNums=F87171&amp;currStreakLabel=F87171&amp;sideLabels=A9A5A0&amp;dates=6E6A65" alt="GitHub contribution streak" width="85%"/>
+
+</div>
+
+<details>
+<summary>📈 More stats (click to expand)</summary>
+
+<br/>
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Turjo101365&amp;theme=github_dark" alt="GitHub profile details" width="100%"/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Turjo101365&amp;theme=github_dark" alt="Repositories per language" width="49%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Turjo101365&amp;theme=github_dark&amp;utcOffset=6" alt="Commit timing" width="49%"/>
+
+</div>
+
+</details>
+
+## 🌍 Contribution Landscape
+
+<div align="center">
+
+<img src="https://ssr-contributions-svg.vercel.app/_/Turjo101365?chart=3dbar&amp;gap=0.6&amp;scale=2&amp;flatten=2&amp;animation=wave&amp;animation_duration=1&amp;animation_delay=0.05&amp;weeks=50&amp;theme=red&amp;widget_size=large&amp;format=svg" alt="Animated 3D contribution landscape" width="100%"/>
+
+<sub>Live widgets come from external services and may occasionally show cached data.</sub>
+
+</div>
+
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&amp;color=B91C1C&amp;height=2&amp;section=header" alt="" width="100%"/></div>
+
+## 🤝 Let's Connect!
+
+<div align="center">
+
+<a href="https://turjo-portfolio.onrender.com"><img src="https://img.shields.io/badge/PORTFOLIO-B91C1C?style=for-the-badge&amp;labelColor=131211&amp;logo=googlechrome&amp;logoColor=ECEBE9" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/tanmoy-chowdhury-turjo-62386644a/"><img src="https://img.shields.io/badge/LINKEDIN-B91C1C?style=for-the-badge&amp;labelColor=131211&amp;logo=linkedin&amp;logoColor=ECEBE9" alt="LinkedIn"/></a>
+<a href="mailto:turjo5892@gmail.com"><img src="https://img.shields.io/badge/EMAIL-B91C1C?style=for-the-badge&amp;labelColor=131211&amp;logo=gmail&amp;logoColor=ECEBE9" alt="Email"/></a>
+<a href="https://github.com/Turjo101365"><img src="https://img.shields.io/badge/GITHUB-B91C1C?style=for-the-badge&amp;labelColor=131211&amp;logo=github&amp;logoColor=ECEBE9" alt="GitHub"/></a>
+
+<br/>
+
+### 💬 "Most of what's here started at a hackathon and ended up deployed."
+
+**If a project helps you, a star means a lot.** ⭐
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=16&amp;duration=3000&amp;pause=1000&amp;color=EF4444&amp;center=true&amp;vCenter=true&amp;repeat=true&amp;width=780&amp;height=48&amp;lines=Thanks%20for%20stopping%20by%21%20%E2%9C%A8;Got%20a%20hard%20problem%20worth%20solving%3F%20Let%E2%80%99s%20talk.;Systems%20where%20precision%20actually%20matters." alt="Animated thank-you message" width="96%"/>
+
+<br/>
+
+<img src="./assets/turjo-signoff.svg" alt="TURJO — always building the next thing" width="100%"/>
 
 </div>
