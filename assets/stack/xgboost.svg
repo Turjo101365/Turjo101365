@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="104" height="112" viewBox="0 0 104 112" role="img" aria-label="XGBoost">
+<title>XGBoost</title>
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22201f"/><stop offset="1" stop-color="#171615"/></linearGradient></defs>
+<rect x="10.5" y="10.5" width="83" height="83" rx="18" fill="url(#g)" stroke="#3a3734"/>
+<rect x="38" y="10" width="28" height="2" rx="1" fill="#EF4444"/>
+<svg x="32" y="32" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#F87171" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M10 10v.2A3 3 0 0 1 8.9 16H5a3 3 0 0 1-1-5.8V10a3 3 0 0 1 6 0" />
+  <path d="M7 16v6" />
+  <path d="M13 19v3" />
+  <path d="M12 19h8.3a1 1 0 0 0 .7-1.7L18 14h.3a1 1 0 0 0 .7-1.7L16 9h.2a1 1 0 0 0 .8-1.7L13 3l-1.4 1.5" />
+</svg>
+<rect x="2" y="95" width="100" height="16" rx="8" fill="#171615"/>
+<text x="52" y="107" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#ECEBE9">XGBoost</text>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="104" height="112" viewBox="0 0 104 112" role="img" aria-label="Sepolia">
+<title>Sepolia</title>
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22201f"/><stop offset="1" stop-color="#171615"/></linearGradient></defs>
+<rect x="10.5" y="10.5" width="83" height="83" rx="18" fill="url(#g)" stroke="#3a3734"/>
+<rect x="38" y="10" width="28" height="2" rx="1" fill="#EF4444"/>
+<svg x="32" y="32" width="40" height="40" viewBox="0 0 24 24"><path fill="#9e9e9e" d="M11.944 17.97L4.58 13.62 11.943 24l7.37-10.38-7.372 4.35h.003zM12.056 0L4.69 12.223l7.365 4.354 7.365-4.35L12.056 0z"/></svg>
+<rect x="2" y="95" width="100" height="16" rx="8" fill="#171615"/>
+<text x="52" y="107" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#ECEBE9">Sepolia</text>
+</svg>
