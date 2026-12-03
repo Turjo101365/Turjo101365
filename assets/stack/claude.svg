@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="104" height="112" viewBox="0 0 104 112" role="img" aria-label="Claude API">
+<title>Claude API</title>
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22201f"/><stop offset="1" stop-color="#171615"/></linearGradient></defs>
+<rect x="10.5" y="10.5" width="83" height="83" rx="18" fill="url(#g)" stroke="#3a3734"/>
+<rect x="38" y="10" width="28" height="2" rx="1" fill="#EF4444"/>
+<svg x="32" y="32" width="40" height="40" viewBox="0 0 24 24"><path fill="#ECEBE9" d="M17.3041 3.541h-3.6718l6.696 16.918H24Zm-10.6082 0L0 20.459h3.7442l1.3693-3.5527h7.0052l1.3693 3.5528h3.7442L10.5363 3.5409Zm-.3712 10.2232 2.2914-5.9456 2.2914 5.9456Z"/></svg>
+<rect x="2" y="95" width="100" height="16" rx="8" fill="#171615"/>
+<text x="52" y="107" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#ECEBE9">Claude API</text>
+</svg>
