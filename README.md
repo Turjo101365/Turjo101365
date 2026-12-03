@@ -60,32 +60,126 @@ motto:     "Most of what's here started at a hackathon and ended up deployed."
 
 <div align="center">
 
-### 「 💻 Languages 」
-<img src="https://skillicons.dev/icons?i=py,ts,js,cs,cpp,php,solidity&amp;theme=dark" alt="Languages"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=18&amp;duration=3000&amp;pause=1000&amp;color=F87171&amp;center=true&amp;vCenter=true&amp;repeat=true&amp;width=820&amp;height=46&amp;lines=Every%20tool%20below%20shipped%20in%20a%20real%20project.;Full%20stack%20%C2%B7%20AI%20%2F%20ML%20%C2%B7%20Optimization%20%C2%B7%20Web3%20%C2%B7%20Earth%20data" alt="Animated tech stack intro"/>
 
-### 「 ⚙️ Backend & Architecture 」
-<img src="https://skillicons.dev/icons?i=nodejs,express,dotnet,fastapi,laravel&amp;theme=dark" alt="Backend"/>
+<br/>
 
-### 「 🎨 Frontend & 3D 」
-<img src="https://skillicons.dev/icons?i=react,vite,threejs,tailwind&amp;theme=dark" alt="Frontend"/>
+<!-- ═══════════════════════ LANGUAGES ═══════════════════════ -->
+### 「 💻 Programming Languages 」
 
+<img src="https://skillicons.dev/icons?i=py,ts,js,cs,cpp,php,solidity,html,css,bash&amp;theme=dark&amp;perline=12" alt="Languages"/>
+
+<!-- ═══════════════════════ FRONTEND ═══════════════════════ -->
+### 「 🎨 Frontend, 3D & Maps 」
+
+<img src="https://skillicons.dev/icons?i=react,vite,threejs,tailwind&amp;theme=dark&amp;perline=12" alt="Frontend"/>
+<br/>
+<img src="https://img.shields.io/badge/React_Router-131211?style=for-the-badge&amp;logo=reactrouter&amp;logoColor=ECEBE9" alt="React Router"/>
+<img src="https://img.shields.io/badge/CesiumJS-131211?style=for-the-badge&amp;logo=cesium&amp;logoColor=ECEBE9" alt="CesiumJS"/>
+<img src="https://img.shields.io/badge/Leaflet-131211?style=for-the-badge&amp;logo=leaflet&amp;logoColor=ECEBE9" alt="Leaflet"/>
+<img src="https://img.shields.io/badge/MediaPipe_WASM-131211?style=for-the-badge&amp;logo=mediapipe&amp;logoColor=ECEBE9" alt="MediaPipe WASM"/>
+<img src="https://img.shields.io/badge/PWA-131211?style=for-the-badge&amp;logo=pwa&amp;logoColor=ECEBE9" alt="PWA"/>
+
+<!-- ═══════════════════════ BACKEND ═══════════════════════ -->
+### 「 ⚙️ Backend & APIs 」
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,dotnet,fastapi,laravel&amp;theme=dark&amp;perline=12" alt="Backend"/>
+<br/>
+<img src="https://img.shields.io/badge/ASP.NET_Core-131211?style=for-the-badge&amp;logo=dotnet&amp;logoColor=ECEBE9" alt="ASP.NET Core"/>
+<img src="https://img.shields.io/badge/Dapper-131211?style=for-the-badge" alt="Dapper"/>
+<img src="https://img.shields.io/badge/EF_Core-131211?style=for-the-badge&amp;logo=dotnet&amp;logoColor=ECEBE9" alt="EF Core"/>
+<img src="https://img.shields.io/badge/Pydantic-131211?style=for-the-badge&amp;logo=pydantic&amp;logoColor=ECEBE9" alt="Pydantic"/>
+<img src="https://img.shields.io/badge/Zod-131211?style=for-the-badge&amp;logo=zod&amp;logoColor=ECEBE9" alt="Zod"/>
+<img src="https://img.shields.io/badge/JWT-131211?style=for-the-badge&amp;logo=jsonwebtokens&amp;logoColor=ECEBE9" alt="JWT"/>
+<img src="https://img.shields.io/badge/REST_%2B_SSE-131211?style=for-the-badge" alt="REST + SSE"/>
+
+<!-- ═══════════════════════ DATABASES ═══════════════════════ -->
 ### 「 🗄️ Databases & Caching 」
-<img src="https://skillicons.dev/icons?i=mysql,postgres,redis,prisma&amp;theme=dark" alt="Databases"/>
-<br/>
-<img src="https://img.shields.io/badge/SQL_SERVER-B91C1C?style=for-the-badge&amp;logo=microsoftsqlserver&amp;logoColor=ECEBE9&amp;labelColor=131211" alt="SQL Server"/>
 
-### 「 🔧 DevOps & Tools 」
-<img src="https://skillicons.dev/icons?i=docker,git,githubactions,linux,postman&amp;theme=dark" alt="DevOps"/>
-
-### 「 🤖 AI / ML & Optimization 」
-<img src="https://skillicons.dev/icons?i=pytorch,sklearn&amp;theme=dark" alt="PyTorch and scikit-learn"/>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,redis,prisma,sqlite&amp;theme=dark&amp;perline=12" alt="Databases"/>
 <br/>
-<img src="https://img.shields.io/badge/LANGCHAIN-131211?style=for-the-badge&amp;logo=langchain&amp;logoColor=ECEBE9" alt="LangChain"/>
-<img src="https://img.shields.io/badge/LANGGRAPH-131211?style=for-the-badge&amp;logo=langgraph&amp;logoColor=ECEBE9" alt="LangGraph"/>
-<img src="https://img.shields.io/badge/OLLAMA-131211?style=for-the-badge&amp;logo=ollama&amp;logoColor=ECEBE9" alt="Ollama"/>
-<img src="https://img.shields.io/badge/YOLO-131211?style=for-the-badge&amp;logo=ultralytics&amp;logoColor=ECEBE9" alt="YOLO"/>
-<img src="https://img.shields.io/badge/SCIPY-131211?style=for-the-badge&amp;logo=scipy&amp;logoColor=ECEBE9" alt="SciPy"/>
-<img src="https://img.shields.io/badge/HUGGING_FACE-131211?style=for-the-badge&amp;logo=huggingface&amp;logoColor=ECEBE9" alt="Hugging Face"/>
+<img src="https://img.shields.io/badge/SQL_Server-131211?style=for-the-badge&amp;logo=microsoftsqlserver&amp;logoColor=ECEBE9" alt="SQL Server"/>
+<img src="https://img.shields.io/badge/pgvector-131211?style=for-the-badge&amp;logo=postgresql&amp;logoColor=ECEBE9" alt="pgvector"/>
+<img src="https://img.shields.io/badge/Row--level_locking-131211?style=for-the-badge" alt="Row-level locking"/>
+
+<!-- ═══════════════════════ AI / ML ═══════════════════════ -->
+### 「 🤖 AI / ML & Data Science 」
+
+<img src="https://skillicons.dev/icons?i=pytorch,sklearn&amp;theme=dark&amp;perline=12" alt="PyTorch and scikit-learn"/>
+<br/>
+<img src="https://img.shields.io/badge/NumPy-131211?style=for-the-badge&amp;logo=numpy&amp;logoColor=ECEBE9" alt="NumPy"/>
+<img src="https://img.shields.io/badge/SciPy-131211?style=for-the-badge&amp;logo=scipy&amp;logoColor=ECEBE9" alt="SciPy"/>
+<img src="https://img.shields.io/badge/LightGBM-131211?style=for-the-badge" alt="LightGBM"/>
+<img src="https://img.shields.io/badge/XGBoost-131211?style=for-the-badge" alt="XGBoost"/>
+<img src="https://img.shields.io/badge/YOLOv8-131211?style=for-the-badge&amp;logo=ultralytics&amp;logoColor=ECEBE9" alt="YOLOv8"/>
+<img src="https://img.shields.io/badge/Hugging_Face-131211?style=for-the-badge&amp;logo=huggingface&amp;logoColor=ECEBE9" alt="Hugging Face"/>
+<img src="https://img.shields.io/badge/bitsandbytes-131211?style=for-the-badge" alt="bitsandbytes"/>
+<img src="https://img.shields.io/badge/Gymnasium_RL-131211?style=for-the-badge" alt="Gymnasium RL"/>
+
+<!-- ═══════════════════════ LLM / AGENTS ═══════════════════════ -->
+### 「 🧠 LLMs, RAG & Agents 」
+
+<img src="https://img.shields.io/badge/LangChain-131211?style=for-the-badge&amp;logo=langchain&amp;logoColor=ECEBE9" alt="LangChain"/>
+<img src="https://img.shields.io/badge/LangGraph-131211?style=for-the-badge&amp;logo=langgraph&amp;logoColor=ECEBE9" alt="LangGraph"/>
+<img src="https://img.shields.io/badge/LangSmith-131211?style=for-the-badge&amp;logo=langchain&amp;logoColor=ECEBE9" alt="LangSmith"/>
+<img src="https://img.shields.io/badge/Ollama-131211?style=for-the-badge&amp;logo=ollama&amp;logoColor=ECEBE9" alt="Ollama"/>
+<img src="https://img.shields.io/badge/OpenAI_API-131211?style=for-the-badge" alt="OpenAI API"/>
+<img src="https://img.shields.io/badge/Claude_API-131211?style=for-the-badge&amp;logo=anthropic&amp;logoColor=ECEBE9" alt="Claude API"/>
+<img src="https://img.shields.io/badge/Multi--LLM_Jury-131211?style=for-the-badge" alt="Multi-LLM Jury"/>
+
+<!-- ═══════════════════════ OPTIMIZATION ═══════════════════════ -->
+### 「 📐 Optimization & Algorithms 」
+
+<img src="https://img.shields.io/badge/HiGHS_LP-131211?style=for-the-badge" alt="HiGHS LP"/>
+<img src="https://img.shields.io/badge/Dijkstra_%2F_A*-131211?style=for-the-badge" alt="Dijkstra / A*"/>
+<img src="https://img.shields.io/badge/Graph_routing-131211?style=for-the-badge" alt="Graph routing"/>
+<img src="https://img.shields.io/badge/DQN_%2F_PPO-131211?style=for-the-badge" alt="DQN / PPO"/>
+<img src="https://img.shields.io/badge/Digital_twin-131211?style=for-the-badge" alt="Digital twin"/>
+<img src="https://img.shields.io/badge/H3_geo_index-131211?style=for-the-badge" alt="H3 geo index"/>
+
+<!-- ═══════════════════════ WEB3 ═══════════════════════ -->
+### 「 ⛓️ Web3 & Smart Contracts 」
+
+<img src="https://skillicons.dev/icons?i=solidity&amp;theme=dark&amp;perline=12" alt="Solidity"/>
+<br/>
+<img src="https://img.shields.io/badge/Ethereum_Sepolia-131211?style=for-the-badge&amp;logo=ethereum&amp;logoColor=ECEBE9" alt="Ethereum Sepolia"/>
+<img src="https://img.shields.io/badge/Hardhat-131211?style=for-the-badge" alt="Hardhat"/>
+<img src="https://img.shields.io/badge/ethers.js-131211?style=for-the-badge&amp;logo=ethers&amp;logoColor=ECEBE9" alt="ethers.js"/>
+<img src="https://img.shields.io/badge/EIP--712-131211?style=for-the-badge" alt="EIP-712"/>
+<img src="https://img.shields.io/badge/SIWE-131211?style=for-the-badge&amp;logo=ethereum&amp;logoColor=ECEBE9" alt="SIWE"/>
+
+<!-- ═══════════════════════ DEVOPS ═══════════════════════ -->
+### 「 🔧 DevOps, Cloud & Observability 」
+
+<img src="https://skillicons.dev/icons?i=docker,git,github,githubactions,linux,nginx,postman,vercel,prometheus,grafana&amp;theme=dark&amp;perline=12" alt="DevOps"/>
+<br/>
+<img src="https://img.shields.io/badge/Render-131211?style=for-the-badge&amp;logo=render&amp;logoColor=ECEBE9" alt="Render"/>
+<img src="https://img.shields.io/badge/k6_load_tests-131211?style=for-the-badge&amp;logo=k6&amp;logoColor=ECEBE9" alt="k6 load tests"/>
+<img src="https://img.shields.io/badge/xUnit-131211?style=for-the-badge" alt="xUnit"/>
+<img src="https://img.shields.io/badge/Vitest-131211?style=for-the-badge&amp;logo=vitest&amp;logoColor=ECEBE9" alt="Vitest"/>
+<img src="https://img.shields.io/badge/Playwright-131211?style=for-the-badge" alt="Playwright"/>
+
+<!-- ═══════════════════════ AT A GLANCE ═══════════════════════ -->
+### 「 🎯 All Technologies at a Glance 」
+
+<img src="https://skillicons.dev/icons?i=py,ts,js,cs,cpp,php,solidity,react,vite,threejs,tailwind,nodejs,express,dotnet,fastapi,laravel,mysql,postgres,redis,prisma,sqlite,pytorch,sklearn,docker,git,github,githubactions,linux,nginx,postman,vercel,prometheus,grafana&amp;theme=dark&amp;perline=12" alt="All technologies"/>
+
+<br/><br/>
+
+<!-- ═══════════════════════ CORE COMPETENCIES ═══════════════════════ -->
+### 「 ⚡ Core Competencies — where I used them 」
+
+| 🏷️ Area | 🛠️ What I do | 📍 Shipped in |
+| :-- | :-- | :-- |
+| **Routing & graphs** | Multi-modal Dijkstra / A* with mode-switch penalties | EZZ GO (Goli Transit) |
+| **Optimization** | Exact LP schedules with SciPy HiGHS, deterministic guardrails | GridWise, FuelGuard |
+| **Concurrency & data integrity** | `UPDLOCK, ROWLOCK`, triggers, idempotent writes | MELA, FuelGuard |
+| **AI agents & LLMs** | LangGraph multi-agent copilots, multi-LLM juries, tool-calling agents | EarthPulse 3D, AcadIQ, RELAY |
+| **Machine learning** | RF / GRU / Isolation Forest, LightGBM forecasts, DQN / PPO | EarthPulse 3D, FuelGuard |
+| **Computer vision** | Fine-tuned YOLOv8n, MediaPipe hand tracking | FridgeMama, EarthPulse 3D |
+| **Earth observation** | NASA FIRMS MODIS ↔ VIIRS harmonization, NASA POWER climate data | EarthPulse 3D, AgroOrbit |
+| **Web3** | Solidity contract with EIP-712 signatures and bounded grants | RELAY (AgentWallet) |
+| **Research** | LLM quantization (FP16 / INT8 / NF4) across 5 languages | ICCIT 2026 submission |
 
 </div>
 
