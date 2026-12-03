@@ -434,7 +434,7 @@ Reframes surveillance from single-site accuracy to **cross-site transferability*
 
 <div align="center">
 
-<img src="https://ssr-contributions-svg.vercel.app/_/Turjo101365?chart=3dbar&amp;gap=0.6&amp;scale=2&amp;flatten=2&amp;animation=wave&amp;animation_duration=1&amp;animation_delay=0.05&amp;weeks=50&amp;theme=red&amp;widget_size=large&amp;format=svg" alt="Animated 3D contribution landscape" width="100%"/>
+<img src="https://ssr-contributions-svg.vercel.app/_/Turjo101365?chart=3dbar&amp;gap=0.6&amp;scale=2&amp;flatten=2&amp;animation=wave&amp;animation_duration=1&amp;animation_delay=0.05&amp;weeks=50&amp;theme=red&amp;colors=161b22,7f1d1d,b91c1c,ef4444,fca5a5&amp;widget_size=large&amp;format=svg" alt="Animated 3D contribution landscape" width="100%"/>
 
 <sub>Live widgets come from external services and may occasionally show cached data.</sub>
 
