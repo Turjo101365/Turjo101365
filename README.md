@@ -56,6 +56,28 @@ motto:     "Most of what's here started at a hackathon and ended up deployed."
 
 </div>
 
+## 📈 Charts & Insights
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Turjo101365&amp;theme=github_dark&amp;utcOffset=6" alt="Bar chart: commits by hour of day (UTC+6)" width="49%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Turjo101365&amp;theme=github_dark" alt="Pie chart: repositories per language" width="49%"/>
+
+<br/><br/>
+
+<img src="https://quickchart.io/chart?v=4&amp;bkg=%23131211&amp;w=520&amp;h=300&amp;format=svg&amp;c=%7B%22type%22%3A%22doughnut%22%2C%22data%22%3A%7B%22labels%22%3A%5B%22Full-stack%20web%22%2C%22AI%20%26%20LLM%20systems%22%2C%22Earth%20%26%20agri%20data%22%2C%22Optimization%22%2C%22Computer%20vision%22%2C%22Web3%20%2B%20AI%20agent%22%5D%2C%22datasets%22%3A%5B%7B%22data%22%3A%5B3%2C2%2C2%2C1%2C1%2C1%5D%2C%22backgroundColor%22%3A%5B%22%23EF4444%22%2C%22%23B91C1C%22%2C%22%23F87171%22%2C%22%237F1D1D%22%2C%22%23FCA5A5%22%2C%22%233A3734%22%5D%2C%22borderColor%22%3A%22%23131211%22%2C%22borderWidth%22%3A3%7D%5D%7D%2C%22options%22%3A%7B%22cutout%22%3A%2258%25%22%2C%22plugins%22%3A%7B%22title%22%3A%7B%22display%22%3Atrue%2C%22text%22%3A%2210%20featured%20projects%20by%20domain%22%2C%22color%22%3A%22%23ECEBE9%22%2C%22font%22%3A%7B%22size%22%3A16%7D%7D%2C%22legend%22%3A%7B%22position%22%3A%22right%22%2C%22labels%22%3A%7B%22color%22%3A%22%23ECEBE9%22%2C%22boxWidth%22%3A14%2C%22font%22%3A%7B%22size%22%3A12%7D%7D%7D%2C%22datalabels%22%3A%7B%22color%22%3A%22%23FFFFFF%22%2C%22font%22%3A%7B%22weight%22%3A%22bold%22%7D%7D%7D%7D%7D" alt="Doughnut chart: 10 featured projects by domain" width="45%"/>
+<img src="https://quickchart.io/chart?v=4&amp;bkg=%23131211&amp;w=620&amp;h=300&amp;format=svg&amp;c=%7B%22type%22%3A%22bar%22%2C%22data%22%3A%7B%22labels%22%3A%5B%22NASA%20Space%20Apps%202026%22%2C%22Shenzhen%20FinTechathon%202026%22%2C%22BUP%20CSE%20Fest%202026%22%2C%22AUST%20CSE%20Carnival%22%2C%22Aethermind%202026%22%5D%2C%22datasets%22%3A%5B%7B%22label%22%3A%22Projects%20entered%22%2C%22data%22%3A%5B1%2C1%2C2%2C1%2C1%5D%2C%22backgroundColor%22%3A%5B%22%23EF4444%22%2C%22%233A3734%22%2C%22%23EF4444%22%2C%22%23EF4444%22%2C%22%233A3734%22%5D%7D%5D%7D%2C%22options%22%3A%7B%22indexAxis%22%3A%22y%22%2C%22plugins%22%3A%7B%22title%22%3A%7B%22display%22%3Atrue%2C%22text%22%3A%22Hackathon%20entries%20%20%5Cu00b7%20%20red%20%3D%20reached%20the%20finals%22%2C%22color%22%3A%22%23ECEBE9%22%2C%22font%22%3A%7B%22size%22%3A15%7D%7D%2C%22legend%22%3A%7B%22display%22%3Afalse%7D%2C%22datalabels%22%3A%7B%22display%22%3Afalse%7D%7D%2C%22scales%22%3A%7B%22x%22%3A%7B%22ticks%22%3A%7B%22color%22%3A%22%23ECEBE9%22%2C%22stepSize%22%3A1%7D%2C%22grid%22%3A%7B%22color%22%3A%22rgba%28236%2C235%2C233%2C0.08%29%22%7D%2C%22beginAtZero%22%3Atrue%2C%22title%22%3A%7B%22display%22%3Atrue%2C%22text%22%3A%22projects%22%2C%22color%22%3A%22%23A9A5A0%22%7D%7D%2C%22y%22%3A%7B%22ticks%22%3A%7B%22color%22%3A%22%23ECEBE9%22%7D%2C%22grid%22%3A%7B%22display%22%3Afalse%7D%7D%7D%7D%7D" alt="Bar chart: hackathon entries, red where the project reached the finals" width="53%"/>
+
+<br/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Turjo101365&amp;theme=github_dark" alt="Contribution history chart" width="100%"/>
+
+<sub>Top row and history are live from GitHub; the domain and hackathon charts are drawn from the projects and recognition listed in this README.</sub>
+
+</div>
+
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&amp;color=B91C1C&amp;height=2&amp;section=header" alt="" width="100%"/></div>
+
 ## ⚡ Tech Stack & Expertise
 
 <div align="center">
@@ -500,29 +522,13 @@ Reframes surveillance from single-site accuracy to **cross-site transferability*
 <div align="center">
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Turjo101365&amp;theme=github_dark" alt="GitHub statistics" width="49%"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Turjo101365&amp;theme=github_dark" alt="Top languages by commit" width="49%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Turjo101365&amp;theme=github_dark" alt="Pie chart: top languages by commit" width="49%"/>
 
 <br/><br/>
 
 <img src="https://streak-stats.demolab.com/?user=Turjo101365&amp;hide_border=true&amp;background=131211&amp;stroke=3A3734&amp;ring=EF4444&amp;fire=EF4444&amp;currStreakNum=ECEBE9&amp;sideNums=F87171&amp;currStreakLabel=F87171&amp;sideLabels=A9A5A0&amp;dates=6E6A65" alt="GitHub contribution streak" width="85%"/>
 
 </div>
-
-<details>
-<summary>📈 More stats (click to expand)</summary>
-
-<br/>
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Turjo101365&amp;theme=github_dark" alt="GitHub profile details" width="100%"/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Turjo101365&amp;theme=github_dark" alt="Repositories per language" width="49%"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Turjo101365&amp;theme=github_dark&amp;utcOffset=6" alt="Commit timing" width="49%"/>
-
-</div>
-
-</details>
 
 ## 🌍 Contribution Landscape
 
