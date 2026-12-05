@@ -310,6 +310,7 @@ motto:     "Most of what's here started at a hackathon and ended up deployed."
       <tr><td>✦</td><td>JWT + bcrypt accounts and order history</td></tr>
       <tr><td>✦</td><td>Server-side price &amp; stock checks at checkout</td></tr>
       <tr><td>✦</td><td>Public order tracking and admin status flow</td></tr>
+      <tr><td>✦</td><td>Redesigned with light and dark themes, Bangla and English</td></tr>
   </table>
   <sub>React 19 · Node.js · Express · PostgreSQL · Render</sub>
   <br/><br/>
