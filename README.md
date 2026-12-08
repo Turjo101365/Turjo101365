@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://turjo-portfolio.onrender.com"><img src="./assets/turjo-motion-header.svg" alt="TANMOY CHOWDHURY TURJO — Full-stack and AI Systems Engineer; animated obsidian and crimson banner" width="100%"/></a>
+<a href="https://turjo-portfolio.onrender.com"><img src="./assets/turjo-header.svg" alt="TANMOY CHOWDHURY TURJO — Full-stack and AI Systems Engineer; animated obsidian and crimson banner" width="100%"/></a>
 
 <br/>
 
