@@ -31,6 +31,6 @@
 <text x="782.7" y="222" text-anchor="middle" class="m" font-size="10" fill="#a9a5a0">Oct</text>
 <rect class="grow" style="animation-delay:0.30s" x="832.9" y="182.8" width="54.1" height="23.2" rx="2" fill="#b91c1c"><title>Nov: 57</title></rect>
 <text x="860.0" y="222" text-anchor="middle" class="m" font-size="10" fill="#a9a5a0">Nov</text>
-<rect class="grow" style="animation-delay:0.33s" x="910.3" y="108.1" width="54.1" height="97.9" rx="2" fill="#ef4444"><title>Dec: 241</title></rect>
+<rect class="grow" style="animation-delay:0.33s" x="910.3" y="100.4" width="54.1" height="105.6" rx="2" fill="#ef4444"><title>Dec: 260</title></rect>
 <text x="937.3" y="222" text-anchor="middle" class="m" font-size="10" fill="#a9a5a0">Dec</text>
 </svg>

@@ -23,11 +23,11 @@
 <rect class="grow" style="animation-delay:0.24s" x="191.6" y="192.0" width="12.3" height="4.0" rx="2" fill="#b91c1c"><title>8: 2</title></rect>
 <rect class="grow" style="animation-delay:0.27s" x="209.3" y="176.0" width="12.3" height="20.0" rx="2" fill="#b91c1c"><title>9: 10</title></rect>
 <text x="215.4" y="212" text-anchor="middle" class="m" font-size="10" fill="#a9a5a0">9</text>
-<rect class="grow" style="animation-delay:0.30s" x="226.9" y="156.0" width="12.3" height="40.0" rx="2" fill="#b91c1c"><title>10: 20</title></rect>
-<rect class="grow" style="animation-delay:0.33s" x="244.5" y="136.0" width="12.3" height="60.0" rx="2" fill="#b91c1c"><title>11: 30</title></rect>
-<rect class="grow" style="animation-delay:0.36s" x="262.1" y="90.0" width="12.3" height="106.0" rx="2" fill="#b91c1c"><title>12: 53</title></rect>
+<rect class="grow" style="animation-delay:0.30s" x="226.9" y="154.0" width="12.3" height="42.0" rx="2" fill="#b91c1c"><title>10: 21</title></rect>
+<rect class="grow" style="animation-delay:0.33s" x="244.5" y="126.0" width="12.3" height="70.0" rx="2" fill="#b91c1c"><title>11: 35</title></rect>
+<rect class="grow" style="animation-delay:0.36s" x="262.1" y="78.0" width="12.3" height="118.0" rx="2" fill="#ef4444"><title>12: 59</title></rect>
 <text x="268.3" y="212" text-anchor="middle" class="m" font-size="10" fill="#a9a5a0">12</text>
-<rect class="grow" style="animation-delay:0.39s" x="279.8" y="88.0" width="12.3" height="108.0" rx="2" fill="#ef4444"><title>13: 54</title></rect>
+<rect class="grow" style="animation-delay:0.39s" x="279.8" y="82.0" width="12.3" height="114.0" rx="2" fill="#b91c1c"><title>13: 57</title></rect>
 <rect class="grow" style="animation-delay:0.42s" x="297.4" y="190.0" width="12.3" height="6.0" rx="2" fill="#b91c1c"><title>14: 3</title></rect>
 <rect class="grow" style="animation-delay:0.45s" x="315.0" y="188.0" width="12.3" height="8.0" rx="2" fill="#b91c1c"><title>15: 4</title></rect>
 <text x="321.2" y="212" text-anchor="middle" class="m" font-size="10" fill="#a9a5a0">15</text>
@@ -36,7 +36,7 @@
 <rect class="grow" style="animation-delay:0.54s" x="367.9" y="144.0" width="12.3" height="52.0" rx="2" fill="#b91c1c"><title>18: 26</title></rect>
 <text x="374.1" y="212" text-anchor="middle" class="m" font-size="10" fill="#a9a5a0">18</text>
 <rect class="grow" style="animation-delay:0.57s" x="385.5" y="136.0" width="12.3" height="60.0" rx="2" fill="#b91c1c"><title>19: 30</title></rect>
-<rect class="grow" style="animation-delay:0.60s" x="403.1" y="158.0" width="12.3" height="38.0" rx="2" fill="#b91c1c"><title>20: 19</title></rect>
+<rect class="grow" style="animation-delay:0.60s" x="403.1" y="154.0" width="12.3" height="42.0" rx="2" fill="#b91c1c"><title>20: 21</title></rect>
 <rect class="grow" style="animation-delay:0.63s" x="420.8" y="160.0" width="12.3" height="36.0" rx="2" fill="#b91c1c"><title>21: 18</title></rect>
 <text x="426.9" y="212" text-anchor="middle" class="m" font-size="10" fill="#a9a5a0">21</text>
 <rect class="grow" style="animation-delay:0.66s" x="438.4" y="166.0" width="12.3" height="30.0" rx="2" fill="#b91c1c"><title>22: 15</title></rect>
