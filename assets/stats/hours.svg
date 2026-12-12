@@ -5,40 +5,40 @@
 <text x="38" y="39" class="f" font-size="17" font-weight="700" fill="#ecebe9">Commits by Hour</text><text x="471" y="38" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="11" fill="#6e6a65">UTC+6 · own repos</text>
 <line x1="24" y1="56" x2="471" y2="56" stroke="#2b2927"/>
 <line x1="48" y1="196.0" x2="471" y2="196.0" stroke="#2b2927"/><text x="40" y="200.0" text-anchor="end" class="m" font-size="10" fill="#6e6a65">0</text>
-<line x1="48" y1="166.0" x2="471" y2="166.0" stroke="#2b2927"/><text x="40" y="170.0" text-anchor="end" class="m" font-size="10" fill="#6e6a65">15</text>
-<line x1="48" y1="136.0" x2="471" y2="136.0" stroke="#2b2927"/><text x="40" y="140.0" text-anchor="end" class="m" font-size="10" fill="#6e6a65">30</text>
-<line x1="48" y1="106.0" x2="471" y2="106.0" stroke="#2b2927"/><text x="40" y="110.0" text-anchor="end" class="m" font-size="10" fill="#6e6a65">45</text>
-<line x1="48" y1="76.0" x2="471" y2="76.0" stroke="#2b2927"/><text x="40" y="80.0" text-anchor="end" class="m" font-size="10" fill="#6e6a65">60</text>
-<rect class="grow" style="animation-delay:0.00s" x="50.6" y="126.0" width="12.3" height="70.0" rx="2" fill="#b91c1c"><title>0: 35</title></rect>
+<line x1="48" y1="166.0" x2="471" y2="166.0" stroke="#2b2927"/><text x="40" y="170.0" text-anchor="end" class="m" font-size="10" fill="#6e6a65">25</text>
+<line x1="48" y1="136.0" x2="471" y2="136.0" stroke="#2b2927"/><text x="40" y="140.0" text-anchor="end" class="m" font-size="10" fill="#6e6a65">50</text>
+<line x1="48" y1="106.0" x2="471" y2="106.0" stroke="#2b2927"/><text x="40" y="110.0" text-anchor="end" class="m" font-size="10" fill="#6e6a65">75</text>
+<line x1="48" y1="76.0" x2="471" y2="76.0" stroke="#2b2927"/><text x="40" y="80.0" text-anchor="end" class="m" font-size="10" fill="#6e6a65">100</text>
+<rect class="grow" style="animation-delay:0.00s" x="50.6" y="154.0" width="12.3" height="42.0" rx="2" fill="#b91c1c"><title>0: 35</title></rect>
 <text x="56.8" y="212" text-anchor="middle" class="m" font-size="10" fill="#a9a5a0">0</text>
-<rect class="grow" style="animation-delay:0.03s" x="68.3" y="130.0" width="12.3" height="66.0" rx="2" fill="#b91c1c"><title>1: 33</title></rect>
-<rect class="grow" style="animation-delay:0.06s" x="85.9" y="164.0" width="12.3" height="32.0" rx="2" fill="#b91c1c"><title>2: 16</title></rect>
-<rect class="grow" style="animation-delay:0.09s" x="103.5" y="186.0" width="12.3" height="10.0" rx="2" fill="#b91c1c"><title>3: 5</title></rect>
+<rect class="grow" style="animation-delay:0.03s" x="68.3" y="156.4" width="12.3" height="39.6" rx="2" fill="#b91c1c"><title>1: 33</title></rect>
+<rect class="grow" style="animation-delay:0.06s" x="85.9" y="176.8" width="12.3" height="19.2" rx="2" fill="#b91c1c"><title>2: 16</title></rect>
+<rect class="grow" style="animation-delay:0.09s" x="103.5" y="190.0" width="12.3" height="6.0" rx="2" fill="#b91c1c"><title>3: 5</title></rect>
 <text x="109.7" y="212" text-anchor="middle" class="m" font-size="10" fill="#a9a5a0">3</text>
 <rect class="grow" style="animation-delay:0.12s" x="121.1" y="196.0" width="12.3" height="0.0" rx="2" fill="#b91c1c"><title>4: 0</title></rect>
 <rect class="grow" style="animation-delay:0.15s" x="138.8" y="196.0" width="12.3" height="0.0" rx="2" fill="#b91c1c"><title>5: 0</title></rect>
 <rect class="grow" style="animation-delay:0.18s" x="156.4" y="196.0" width="12.3" height="0.0" rx="2" fill="#b91c1c"><title>6: 0</title></rect>
 <text x="162.6" y="212" text-anchor="middle" class="m" font-size="10" fill="#a9a5a0">6</text>
-<rect class="grow" style="animation-delay:0.21s" x="174.0" y="182.0" width="12.3" height="14.0" rx="2" fill="#b91c1c"><title>7: 7</title></rect>
-<rect class="grow" style="animation-delay:0.24s" x="191.6" y="192.0" width="12.3" height="4.0" rx="2" fill="#b91c1c"><title>8: 2</title></rect>
-<rect class="grow" style="animation-delay:0.27s" x="209.3" y="176.0" width="12.3" height="20.0" rx="2" fill="#b91c1c"><title>9: 10</title></rect>
+<rect class="grow" style="animation-delay:0.21s" x="174.0" y="187.6" width="12.3" height="8.4" rx="2" fill="#b91c1c"><title>7: 7</title></rect>
+<rect class="grow" style="animation-delay:0.24s" x="191.6" y="193.6" width="12.3" height="2.4" rx="2" fill="#b91c1c"><title>8: 2</title></rect>
+<rect class="grow" style="animation-delay:0.27s" x="209.3" y="184.0" width="12.3" height="12.0" rx="2" fill="#b91c1c"><title>9: 10</title></rect>
 <text x="215.4" y="212" text-anchor="middle" class="m" font-size="10" fill="#a9a5a0">9</text>
-<rect class="grow" style="animation-delay:0.30s" x="226.9" y="154.0" width="12.3" height="42.0" rx="2" fill="#b91c1c"><title>10: 21</title></rect>
-<rect class="grow" style="animation-delay:0.33s" x="244.5" y="126.0" width="12.3" height="70.0" rx="2" fill="#b91c1c"><title>11: 35</title></rect>
-<rect class="grow" style="animation-delay:0.36s" x="262.1" y="78.0" width="12.3" height="118.0" rx="2" fill="#ef4444"><title>12: 59</title></rect>
+<rect class="grow" style="animation-delay:0.30s" x="226.9" y="170.8" width="12.3" height="25.2" rx="2" fill="#b91c1c"><title>10: 21</title></rect>
+<rect class="grow" style="animation-delay:0.33s" x="244.5" y="98.8" width="12.3" height="97.2" rx="2" fill="#ef4444"><title>11: 81</title></rect>
+<rect class="grow" style="animation-delay:0.36s" x="262.1" y="120.4" width="12.3" height="75.6" rx="2" fill="#b91c1c"><title>12: 63</title></rect>
 <text x="268.3" y="212" text-anchor="middle" class="m" font-size="10" fill="#a9a5a0">12</text>
-<rect class="grow" style="animation-delay:0.39s" x="279.8" y="82.0" width="12.3" height="114.0" rx="2" fill="#b91c1c"><title>13: 57</title></rect>
-<rect class="grow" style="animation-delay:0.42s" x="297.4" y="190.0" width="12.3" height="6.0" rx="2" fill="#b91c1c"><title>14: 3</title></rect>
-<rect class="grow" style="animation-delay:0.45s" x="315.0" y="188.0" width="12.3" height="8.0" rx="2" fill="#b91c1c"><title>15: 4</title></rect>
+<rect class="grow" style="animation-delay:0.39s" x="279.8" y="127.6" width="12.3" height="68.4" rx="2" fill="#b91c1c"><title>13: 57</title></rect>
+<rect class="grow" style="animation-delay:0.42s" x="297.4" y="192.4" width="12.3" height="3.6" rx="2" fill="#b91c1c"><title>14: 3</title></rect>
+<rect class="grow" style="animation-delay:0.45s" x="315.0" y="191.2" width="12.3" height="4.8" rx="2" fill="#b91c1c"><title>15: 4</title></rect>
 <text x="321.2" y="212" text-anchor="middle" class="m" font-size="10" fill="#a9a5a0">15</text>
-<rect class="grow" style="animation-delay:0.48s" x="332.6" y="150.0" width="12.3" height="46.0" rx="2" fill="#b91c1c"><title>16: 23</title></rect>
-<rect class="grow" style="animation-delay:0.51s" x="350.3" y="144.0" width="12.3" height="52.0" rx="2" fill="#b91c1c"><title>17: 26</title></rect>
-<rect class="grow" style="animation-delay:0.54s" x="367.9" y="144.0" width="12.3" height="52.0" rx="2" fill="#b91c1c"><title>18: 26</title></rect>
+<rect class="grow" style="animation-delay:0.48s" x="332.6" y="168.4" width="12.3" height="27.6" rx="2" fill="#b91c1c"><title>16: 23</title></rect>
+<rect class="grow" style="animation-delay:0.51s" x="350.3" y="164.8" width="12.3" height="31.2" rx="2" fill="#b91c1c"><title>17: 26</title></rect>
+<rect class="grow" style="animation-delay:0.54s" x="367.9" y="164.8" width="12.3" height="31.2" rx="2" fill="#b91c1c"><title>18: 26</title></rect>
 <text x="374.1" y="212" text-anchor="middle" class="m" font-size="10" fill="#a9a5a0">18</text>
-<rect class="grow" style="animation-delay:0.57s" x="385.5" y="136.0" width="12.3" height="60.0" rx="2" fill="#b91c1c"><title>19: 30</title></rect>
-<rect class="grow" style="animation-delay:0.60s" x="403.1" y="154.0" width="12.3" height="42.0" rx="2" fill="#b91c1c"><title>20: 21</title></rect>
-<rect class="grow" style="animation-delay:0.63s" x="420.8" y="160.0" width="12.3" height="36.0" rx="2" fill="#b91c1c"><title>21: 18</title></rect>
+<rect class="grow" style="animation-delay:0.57s" x="385.5" y="160.0" width="12.3" height="36.0" rx="2" fill="#b91c1c"><title>19: 30</title></rect>
+<rect class="grow" style="animation-delay:0.60s" x="403.1" y="169.6" width="12.3" height="26.4" rx="2" fill="#b91c1c"><title>20: 22</title></rect>
+<rect class="grow" style="animation-delay:0.63s" x="420.8" y="174.4" width="12.3" height="21.6" rx="2" fill="#b91c1c"><title>21: 18</title></rect>
 <text x="426.9" y="212" text-anchor="middle" class="m" font-size="10" fill="#a9a5a0">21</text>
-<rect class="grow" style="animation-delay:0.66s" x="438.4" y="166.0" width="12.3" height="30.0" rx="2" fill="#b91c1c"><title>22: 15</title></rect>
-<rect class="grow" style="animation-delay:0.69s" x="456.0" y="162.0" width="12.3" height="34.0" rx="2" fill="#b91c1c"><title>23: 17</title></rect>
+<rect class="grow" style="animation-delay:0.66s" x="438.4" y="178.0" width="12.3" height="18.0" rx="2" fill="#b91c1c"><title>22: 15</title></rect>
+<rect class="grow" style="animation-delay:0.69s" x="456.0" y="175.6" width="12.3" height="20.4" rx="2" fill="#b91c1c"><title>23: 17</title></rect>
 </svg>
